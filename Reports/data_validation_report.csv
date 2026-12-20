@@ -1,0 +1,79 @@
+dataset,validation_check,invalid_records,status
+customers,Unexpected Missing Values,0,PASS
+products,Unexpected Missing Values,0,PASS
+dark_stores,Unexpected Missing Values,0,PASS
+delivery_partners,Unexpected Missing Values,0,PASS
+order_items,Unexpected Missing Values,0,PASS
+inventory,Unexpected Missing Values,0,PASS
+orders,Delivered - Missing partner_id,0,PASS
+orders,Cancelled - Unexpected partner_id,0,PASS
+orders,Delivered - Missing delivery_datetime,0,PASS
+orders,Cancelled - Unexpected delivery_datetime,0,PASS
+orders,Delivered - Missing actual_delivery_minutes,0,PASS
+orders,Cancelled - Unexpected actual_delivery_minutes,0,PASS
+orders,Delivered - Unexpected Cancellation Reason,0,PASS
+orders,Cancelled - Missing Cancellation Reason,0,PASS
+orders,Required Columns Missing Values,0,PASS
+orders,Invalid Order Status,0,PASS
+customers,Duplicate customer_id,0,PASS
+customers,Missing customer_id,0,PASS
+products,Duplicate product_id,0,PASS
+products,Missing product_id,0,PASS
+dark_stores,Duplicate store_id,0,PASS
+dark_stores,Missing store_id,0,PASS
+delivery_partners,Duplicate partner_id,0,PASS
+delivery_partners,Missing partner_id,0,PASS
+orders,Duplicate order_id,0,PASS
+orders,Missing order_id,0,PASS
+order_items,Duplicate order_item_id,0,PASS
+order_items,Missing order_item_id,0,PASS
+inventory,Duplicate inventory_id,0,PASS
+inventory,Missing inventory_id,0,PASS
+delivery_partners,store_id -> dark_stores,0,PASS
+orders,customer_id -> customers,0,PASS
+orders,store_id -> dark_stores,0,PASS
+orders,partner_id -> delivery_partners,0,PASS
+order_items,order_id -> orders,0,PASS
+order_items,product_id -> products,0,PASS
+inventory,store_id -> dark_stores,0,PASS
+inventory,product_id -> products,0,PASS
+orders,Customer and Store City Mismatch,0,PASS
+orders,Partner and Order Store Mismatch,0,PASS
+customers,Invalid Date Format - registration_date,0,PASS
+dark_stores,Invalid Date Format - opening_date,0,PASS
+delivery_partners,Invalid Date Format - joining_date,0,PASS
+orders,Invalid Date Format - order_datetime,0,PASS
+orders,Invalid Date Format - delivery_datetime,0,PASS
+inventory,Invalid Date Format - snapshot_date,0,PASS
+customers,Future Date - registration_date,0,PASS
+dark_stores,Future Date - opening_date,0,PASS
+delivery_partners,Future Date - joining_date,0,PASS
+orders,Future Date - order_datetime,0,PASS
+orders,Future Date - delivery_datetime,0,PASS
+inventory,Future Date - snapshot_date,0,PASS
+orders,Order Before Customer Registration,0,PASS
+orders,Order Before Store Opening,0,PASS
+orders,Order Before Partner Joining,0,PASS
+delivery_partners,Partner Joined Before Store Opening,0,PASS
+inventory,Inventory Before Store Opening,0,PASS
+orders,Delivery Before Order Time,0,PASS
+orders,Delivery Duration Mismatch,0,PASS
+orders,Non-Positive Delivery Duration,0,PASS
+orders,Invalid Promised Delivery Time,0,PASS
+products,Non-Positive Selling Price,0,PASS
+products,Non-Positive Cost Price,0,PASS
+products,Cost Price Above Selling Price,0,PASS
+order_items,Invalid Quantity,0,PASS
+order_items,Item Total Price Mismatch,0,PASS
+order_items,Unit Selling Price Mismatch,0,PASS
+order_items,Unit Cost Price Mismatch,0,PASS
+order_items,Duplicate Products Within Order,0,PASS
+orders,Order Amount Mismatch,0,PASS
+orders,Non-Positive Order Amount,0,PASS
+orders,Negative Discount,0,PASS
+orders,Discount Above Order Amount,0,PASS
+orders,Discount Above 15 Percent,0,PASS
+orders,Negative Delivery Fee,0,PASS
+orders,Negative Delivery Cost,0,PASS
+orders,Cancelled Order With Delivery Fee,0,PASS
+orders,Cancelled Order With Delivery Cost,0,PASS

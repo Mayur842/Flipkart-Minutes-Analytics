@@ -1,0 +1,12 @@
+anomaly_type,total_records,anomaly_count,anomaly_percentage
+Order Amount Outlier,50000,1470,2.94
+Delivery Time Outlier,47000,3498,7.44
+Excessive Delivery Delay,47000,1767,3.76
+High Discount Orders,50000,2415,4.83
+Loss Making Orders,47000,2844,6.05
+Product Price Outlier,1000,0,0.0
+Out of Stock,10000,991,9.91
+Low Stock,10000,1429,14.29
+Overstock,10000,493,4.93
+Inventory Wastage Outlier,10000,634,6.34
+Combined Order Anomaly,50000,9384,18.77

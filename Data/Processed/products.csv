@@ -1,0 +1,1001 @@
+product_id,product_name,category,subcategory,brand,cost_price,selling_price,shelf_life_days,price_outlier_flag,unit_profit,profit_margin_percentage,is_perishable
+PROD00001,Farm Fresh Apple 250g,Fruits & Vegetables,Apple,Farm Fresh,114.89,183,14,0,68.11,37.22,1
+PROD00002,Farm Fresh Apple 500g,Fruits & Vegetables,Apple,Farm Fresh,59.51,90,5,0,30.49,33.88,1
+PROD00003,Farm Fresh Apple 1kg,Fruits & Vegetables,Apple,Farm Fresh,130.13,208,14,0,77.87,37.44,1
+PROD00004,Farm Fresh Apple 2kg,Fruits & Vegetables,Apple,Farm Fresh,182.61,248,12,0,65.39,26.37,1
+PROD00005,Farm Fresh Apple 5kg,Fruits & Vegetables,Apple,Farm Fresh,77.82,128,4,0,50.18,39.2,1
+PROD00006,Fresh Basket Apple 250g,Fruits & Vegetables,Apple,Fresh Basket,49.36,75,12,0,25.64,34.19,1
+PROD00007,Fresh Basket Apple 500g,Fruits & Vegetables,Apple,Fresh Basket,19.25,26,14,0,6.75,25.96,1
+PROD00008,Fresh Basket Apple 1kg,Fruits & Vegetables,Apple,Fresh Basket,144.21,186,9,0,41.79,22.47,1
+PROD00009,Fresh Basket Apple 2kg,Fruits & Vegetables,Apple,Fresh Basket,54.13,76,7,0,21.87,28.78,1
+PROD00010,Fresh Basket Apple 5kg,Fruits & Vegetables,Apple,Fresh Basket,185.53,227,15,0,41.47,18.27,1
+PROD00011,Nature Fresh Apple 250g,Fruits & Vegetables,Apple,Nature Fresh,144.62,226,9,0,81.38,36.01,1
+PROD00012,Nature Fresh Apple 500g,Fruits & Vegetables,Apple,Nature Fresh,71.63,107,6,0,35.37,33.06,1
+PROD00013,Nature Fresh Apple 1kg,Fruits & Vegetables,Apple,Nature Fresh,147.09,215,4,0,67.91,31.59,1
+PROD00014,Nature Fresh Apple 2kg,Fruits & Vegetables,Apple,Nature Fresh,73.03,117,8,0,43.97,37.58,1
+PROD00015,Nature Fresh Apple 5kg,Fruits & Vegetables,Apple,Nature Fresh,115.91,174,3,0,58.09,33.39,1
+PROD00016,Local Farm Apple 250g,Fruits & Vegetables,Apple,Local Farm,147.26,206,4,0,58.74,28.51,1
+PROD00017,Local Farm Apple 500g,Fruits & Vegetables,Apple,Local Farm,71.89,116,7,0,44.11,38.03,1
+PROD00018,Local Farm Apple 1kg,Fruits & Vegetables,Apple,Local Farm,175.66,232,8,0,56.34,24.28,1
+PROD00019,Local Farm Apple 2kg,Fruits & Vegetables,Apple,Local Farm,108.23,167,4,0,58.77,35.19,1
+PROD00020,Local Farm Apple 5kg,Fruits & Vegetables,Apple,Local Farm,23.72,31,15,0,7.28,23.48,1
+PROD00021,Farm Fresh Banana 250g,Fruits & Vegetables,Banana,Farm Fresh,79.55,94,6,0,14.45,15.37,1
+PROD00022,Farm Fresh Banana 500g,Fruits & Vegetables,Banana,Farm Fresh,150.69,241,7,0,90.31,37.47,1
+PROD00023,Farm Fresh Banana 1kg,Fruits & Vegetables,Banana,Farm Fresh,103.21,136,8,0,32.79,24.11,1
+PROD00024,Farm Fresh Banana 2kg,Fruits & Vegetables,Banana,Farm Fresh,42.25,61,6,0,18.75,30.74,1
+PROD00025,Farm Fresh Banana 5kg,Fruits & Vegetables,Banana,Farm Fresh,127.35,191,13,0,63.65,33.32,1
+PROD00026,Fresh Basket Banana 250g,Fruits & Vegetables,Banana,Fresh Basket,114.3,185,13,0,70.7,38.22,1
+PROD00027,Fresh Basket Banana 500g,Fruits & Vegetables,Banana,Fresh Basket,46.21,63,6,0,16.79,26.65,1
+PROD00028,Fresh Basket Banana 1kg,Fruits & Vegetables,Banana,Fresh Basket,43.65,61,7,0,17.35,28.44,1
+PROD00029,Fresh Basket Banana 2kg,Fruits & Vegetables,Banana,Fresh Basket,141.28,183,6,0,41.72,22.8,1
+PROD00030,Fresh Basket Banana 5kg,Fruits & Vegetables,Banana,Fresh Basket,132.81,195,15,0,62.19,31.89,1
+PROD00031,Nature Fresh Banana 250g,Fruits & Vegetables,Banana,Nature Fresh,133.85,218,3,0,84.15,38.6,1
+PROD00032,Nature Fresh Banana 500g,Fruits & Vegetables,Banana,Nature Fresh,153.42,226,7,0,72.58,32.12,1
+PROD00033,Nature Fresh Banana 1kg,Fruits & Vegetables,Banana,Nature Fresh,23.5,36,12,0,12.5,34.72,1
+PROD00034,Nature Fresh Banana 2kg,Fruits & Vegetables,Banana,Nature Fresh,190.19,244,6,0,53.81,22.05,1
+PROD00035,Nature Fresh Banana 5kg,Fruits & Vegetables,Banana,Nature Fresh,135.54,187,13,0,51.46,27.52,1
+PROD00036,Local Farm Banana 250g,Fruits & Vegetables,Banana,Local Farm,87.09,137,5,0,49.91,36.43,1
+PROD00037,Local Farm Banana 500g,Fruits & Vegetables,Banana,Local Farm,65.26,83,11,0,17.74,21.37,1
+PROD00038,Local Farm Banana 1kg,Fruits & Vegetables,Banana,Local Farm,68.45,87,9,0,18.55,21.32,1
+PROD00039,Local Farm Banana 2kg,Fruits & Vegetables,Banana,Local Farm,185.72,249,8,0,63.28,25.41,1
+PROD00040,Local Farm Banana 5kg,Fruits & Vegetables,Banana,Local Farm,64.55,76,5,0,11.45,15.07,1
+PROD00041,Farm Fresh Tomato 250g,Fruits & Vegetables,Tomato,Farm Fresh,108.51,150,15,0,41.49,27.66,1
+PROD00042,Farm Fresh Tomato 500g,Fruits & Vegetables,Tomato,Farm Fresh,26.09,32,5,0,5.91,18.47,1
+PROD00043,Farm Fresh Tomato 1kg,Fruits & Vegetables,Tomato,Farm Fresh,115.2,180,13,0,64.8,36.0,1
+PROD00044,Farm Fresh Tomato 2kg,Fruits & Vegetables,Tomato,Farm Fresh,95.89,128,9,0,32.11,25.09,1
+PROD00045,Farm Fresh Tomato 5kg,Fruits & Vegetables,Tomato,Farm Fresh,87.63,117,10,0,29.37,25.1,1
+PROD00046,Fresh Basket Tomato 250g,Fruits & Vegetables,Tomato,Fresh Basket,102.74,155,11,0,52.26,33.72,1
+PROD00047,Fresh Basket Tomato 500g,Fruits & Vegetables,Tomato,Fresh Basket,200.55,240,13,0,39.45,16.44,1
+PROD00048,Fresh Basket Tomato 1kg,Fruits & Vegetables,Tomato,Fresh Basket,128.24,204,11,0,75.76,37.14,1
+PROD00049,Fresh Basket Tomato 2kg,Fruits & Vegetables,Tomato,Fresh Basket,141.34,212,13,0,70.66,33.33,1
+PROD00050,Fresh Basket Tomato 5kg,Fruits & Vegetables,Tomato,Fresh Basket,67.18,107,9,0,39.82,37.21,1
+PROD00051,Nature Fresh Tomato 250g,Fruits & Vegetables,Tomato,Nature Fresh,42.81,60,14,0,17.19,28.65,1
+PROD00052,Nature Fresh Tomato 500g,Fruits & Vegetables,Tomato,Nature Fresh,190.3,244,11,0,53.7,22.01,1
+PROD00053,Nature Fresh Tomato 1kg,Fruits & Vegetables,Tomato,Nature Fresh,138.6,215,4,0,76.4,35.53,1
+PROD00054,Nature Fresh Tomato 2kg,Fruits & Vegetables,Tomato,Nature Fresh,183.03,242,13,0,58.97,24.37,1
+PROD00055,Nature Fresh Tomato 5kg,Fruits & Vegetables,Tomato,Nature Fresh,112.08,149,5,0,36.92,24.78,1
+PROD00056,Local Farm Tomato 250g,Fruits & Vegetables,Tomato,Local Farm,90.92,115,11,0,24.08,20.94,1
+PROD00057,Local Farm Tomato 500g,Fruits & Vegetables,Tomato,Local Farm,181.9,219,3,0,37.1,16.94,1
+PROD00058,Local Farm Tomato 1kg,Fruits & Vegetables,Tomato,Local Farm,117.82,173,3,0,55.18,31.9,1
+PROD00059,Local Farm Tomato 2kg,Fruits & Vegetables,Tomato,Local Farm,39.95,48,15,0,8.05,16.77,1
+PROD00060,Local Farm Tomato 5kg,Fruits & Vegetables,Tomato,Local Farm,64.67,98,6,0,33.33,34.01,1
+PROD00061,Farm Fresh Potato 250g,Fruits & Vegetables,Potato,Farm Fresh,181.01,244,4,0,62.99,25.82,1
+PROD00062,Farm Fresh Potato 500g,Fruits & Vegetables,Potato,Farm Fresh,32.1,41,4,0,8.9,21.71,1
+PROD00063,Farm Fresh Potato 1kg,Fruits & Vegetables,Potato,Farm Fresh,156.9,214,5,0,57.1,26.68,1
+PROD00064,Farm Fresh Potato 2kg,Fruits & Vegetables,Potato,Farm Fresh,39.78,52,11,0,12.22,23.5,1
+PROD00065,Farm Fresh Potato 5kg,Fruits & Vegetables,Potato,Farm Fresh,41.31,62,12,0,20.69,33.37,1
+PROD00066,Fresh Basket Potato 250g,Fruits & Vegetables,Potato,Fresh Basket,107.66,128,11,0,20.34,15.89,1
+PROD00067,Fresh Basket Potato 500g,Fruits & Vegetables,Potato,Fresh Basket,166.67,213,6,0,46.33,21.75,1
+PROD00068,Fresh Basket Potato 1kg,Fruits & Vegetables,Potato,Fresh Basket,136.94,202,13,0,65.06,32.21,1
+PROD00069,Fresh Basket Potato 2kg,Fruits & Vegetables,Potato,Fresh Basket,128.96,186,11,0,57.04,30.67,1
+PROD00070,Fresh Basket Potato 5kg,Fruits & Vegetables,Potato,Fresh Basket,85.08,135,6,0,49.92,36.98,1
+PROD00071,Nature Fresh Potato 250g,Fruits & Vegetables,Potato,Nature Fresh,24.64,36,12,0,11.36,31.56,1
+PROD00072,Nature Fresh Potato 500g,Fruits & Vegetables,Potato,Nature Fresh,105.86,161,6,0,55.14,34.25,1
+PROD00073,Nature Fresh Potato 1kg,Fruits & Vegetables,Potato,Nature Fresh,12.97,21,13,0,8.03,38.24,1
+PROD00074,Nature Fresh Potato 2kg,Fruits & Vegetables,Potato,Nature Fresh,23.0,35,3,0,12.0,34.29,1
+PROD00075,Nature Fresh Potato 5kg,Fruits & Vegetables,Potato,Nature Fresh,163.83,240,11,0,76.17,31.74,1
+PROD00076,Local Farm Potato 250g,Fruits & Vegetables,Potato,Local Farm,53.57,80,10,0,26.43,33.04,1
+PROD00077,Local Farm Potato 500g,Fruits & Vegetables,Potato,Local Farm,54.38,74,14,0,19.62,26.51,1
+PROD00078,Local Farm Potato 1kg,Fruits & Vegetables,Potato,Local Farm,181.98,245,10,0,63.02,25.72,1
+PROD00079,Local Farm Potato 2kg,Fruits & Vegetables,Potato,Local Farm,65.28,82,15,0,16.72,20.39,1
+PROD00080,Local Farm Potato 5kg,Fruits & Vegetables,Potato,Local Farm,80.3,124,4,0,43.7,35.24,1
+PROD00081,Farm Fresh Onion 250g,Fruits & Vegetables,Onion,Farm Fresh,133.06,188,9,0,54.94,29.22,1
+PROD00082,Farm Fresh Onion 500g,Fruits & Vegetables,Onion,Farm Fresh,89.59,125,14,0,35.41,28.33,1
+PROD00083,Farm Fresh Onion 1kg,Fruits & Vegetables,Onion,Farm Fresh,25.36,33,13,0,7.64,23.15,1
+PROD00084,Farm Fresh Onion 2kg,Fruits & Vegetables,Onion,Farm Fresh,27.68,45,14,0,17.32,38.49,1
+PROD00085,Farm Fresh Onion 5kg,Fruits & Vegetables,Onion,Farm Fresh,84.82,106,4,0,21.18,19.98,1
+PROD00086,Fresh Basket Onion 250g,Fruits & Vegetables,Onion,Fresh Basket,53.78,83,11,0,29.22,35.2,1
+PROD00087,Fresh Basket Onion 500g,Fruits & Vegetables,Onion,Fresh Basket,85.1,134,5,0,48.9,36.49,1
+PROD00088,Fresh Basket Onion 1kg,Fruits & Vegetables,Onion,Fresh Basket,65.12,91,4,0,25.88,28.44,1
+PROD00089,Fresh Basket Onion 2kg,Fruits & Vegetables,Onion,Fresh Basket,106.67,133,11,0,26.33,19.8,1
+PROD00090,Fresh Basket Onion 5kg,Fruits & Vegetables,Onion,Fresh Basket,27.57,45,11,0,17.43,38.73,1
+PROD00091,Nature Fresh Onion 250g,Fruits & Vegetables,Onion,Nature Fresh,141.26,234,4,0,92.74,39.63,1
+PROD00092,Nature Fresh Onion 500g,Fruits & Vegetables,Onion,Nature Fresh,172.18,212,5,0,39.82,18.78,1
+PROD00093,Nature Fresh Onion 1kg,Fruits & Vegetables,Onion,Nature Fresh,89.45,124,6,0,34.55,27.86,1
+PROD00094,Nature Fresh Onion 2kg,Fruits & Vegetables,Onion,Nature Fresh,168.76,241,3,0,72.24,29.98,1
+PROD00095,Nature Fresh Onion 5kg,Fruits & Vegetables,Onion,Nature Fresh,43.07,62,9,0,18.93,30.53,1
+PROD00096,Local Farm Onion 250g,Fruits & Vegetables,Onion,Local Farm,72.35,87,15,0,14.65,16.84,1
+PROD00097,Local Farm Onion 500g,Fruits & Vegetables,Onion,Local Farm,91.3,136,14,0,44.7,32.87,1
+PROD00098,Local Farm Onion 1kg,Fruits & Vegetables,Onion,Local Farm,175.71,207,11,0,31.29,15.12,1
+PROD00099,Local Farm Onion 2kg,Fruits & Vegetables,Onion,Local Farm,147.34,189,5,0,41.66,22.04,1
+PROD00100,Local Farm Onion 5kg,Fruits & Vegetables,Onion,Local Farm,45.84,68,3,0,22.16,32.59,1
+PROD00101,Amul Milk 100g,Dairy & Breakfast,Milk,Amul,247.72,316,12,0,68.28,21.61,1
+PROD00102,Amul Milk 200g,Dairy & Breakfast,Milk,Amul,110.57,180,79,0,69.43,38.57,1
+PROD00103,Amul Milk 250g,Dairy & Breakfast,Milk,Amul,191.59,264,72,0,72.41,27.43,1
+PROD00104,Amul Milk 500g,Dairy & Breakfast,Milk,Amul,61.42,100,70,0,38.58,38.58,1
+PROD00105,Amul Milk 1kg,Dairy & Breakfast,Milk,Amul,49.58,61,13,0,11.42,18.72,1
+PROD00106,Mother Dairy Milk 100g,Dairy & Breakfast,Milk,Mother Dairy,199.9,324,35,0,124.1,38.3,1
+PROD00107,Mother Dairy Milk 200g,Dairy & Breakfast,Milk,Mother Dairy,142.37,226,77,0,83.63,37.0,1
+PROD00108,Mother Dairy Milk 250g,Dairy & Breakfast,Milk,Mother Dairy,108.73,146,10,0,37.27,25.53,1
+PROD00109,Mother Dairy Milk 500g,Dairy & Breakfast,Milk,Mother Dairy,209.11,337,89,0,127.89,37.95,1
+PROD00110,Mother Dairy Milk 1kg,Dairy & Breakfast,Milk,Mother Dairy,235.74,318,45,0,82.26,25.87,1
+PROD00111,Gokul Milk 100g,Dairy & Breakfast,Milk,Gokul,99.61,153,45,0,53.39,34.9,1
+PROD00112,Gokul Milk 200g,Dairy & Breakfast,Milk,Gokul,94.63,142,21,0,47.37,33.36,1
+PROD00113,Gokul Milk 250g,Dairy & Breakfast,Milk,Gokul,276.38,363,63,0,86.62,23.86,1
+PROD00114,Gokul Milk 500g,Dairy & Breakfast,Milk,Gokul,150.64,181,14,0,30.36,16.77,1
+PROD00115,Gokul Milk 1kg,Dairy & Breakfast,Milk,Gokul,17.15,24,77,0,6.85,28.54,1
+PROD00116,Britannia Milk 100g,Dairy & Breakfast,Milk,Britannia,43.9,71,32,0,27.1,38.17,1
+PROD00117,Britannia Milk 200g,Dairy & Breakfast,Milk,Britannia,185.9,279,49,0,93.1,33.37,1
+PROD00118,Britannia Milk 250g,Dairy & Breakfast,Milk,Britannia,45.09,55,52,0,9.91,18.02,1
+PROD00119,Britannia Milk 500g,Dairy & Breakfast,Milk,Britannia,105.51,165,74,0,59.49,36.05,1
+PROD00120,Britannia Milk 1kg,Dairy & Breakfast,Milk,Britannia,256.74,380,88,0,123.26,32.44,1
+PROD00121,Amul Curd 100g,Dairy & Breakfast,Curd,Amul,174.57,290,75,0,115.43,39.8,1
+PROD00122,Amul Curd 200g,Dairy & Breakfast,Curd,Amul,144.1,173,18,0,28.9,16.71,1
+PROD00123,Amul Curd 250g,Dairy & Breakfast,Curd,Amul,58.62,88,18,0,29.38,33.39,1
+PROD00124,Amul Curd 500g,Dairy & Breakfast,Curd,Amul,295.32,400,39,0,104.68,26.17,1
+PROD00125,Amul Curd 1kg,Dairy & Breakfast,Curd,Amul,123.2,164,48,0,40.8,24.88,1
+PROD00126,Mother Dairy Curd 100g,Dairy & Breakfast,Curd,Mother Dairy,95.71,124,38,0,28.29,22.81,1
+PROD00127,Mother Dairy Curd 200g,Dairy & Breakfast,Curd,Mother Dairy,200.75,278,11,0,77.25,27.79,1
+PROD00128,Mother Dairy Curd 250g,Dairy & Breakfast,Curd,Mother Dairy,50.82,67,40,0,16.18,24.15,1
+PROD00129,Mother Dairy Curd 500g,Dairy & Breakfast,Curd,Mother Dairy,25.24,42,21,0,16.76,39.9,1
+PROD00130,Mother Dairy Curd 1kg,Dairy & Breakfast,Curd,Mother Dairy,292.35,346,25,0,53.65,15.51,1
+PROD00131,Gokul Curd 100g,Dairy & Breakfast,Curd,Gokul,283.47,399,59,0,115.53,28.95,1
+PROD00132,Gokul Curd 200g,Dairy & Breakfast,Curd,Gokul,184.94,307,14,0,122.06,39.76,1
+PROD00133,Gokul Curd 250g,Dairy & Breakfast,Curd,Gokul,308.09,373,74,0,64.91,17.4,1
+PROD00134,Gokul Curd 500g,Dairy & Breakfast,Curd,Gokul,30.73,38,79,0,7.27,19.13,1
+PROD00135,Gokul Curd 1kg,Dairy & Breakfast,Curd,Gokul,192.38,302,21,0,109.62,36.3,1
+PROD00136,Britannia Curd 100g,Dairy & Breakfast,Curd,Britannia,27.76,41,10,0,13.24,32.29,1
+PROD00137,Britannia Curd 200g,Dairy & Breakfast,Curd,Britannia,132.46,203,36,0,70.54,34.75,1
+PROD00138,Britannia Curd 250g,Dairy & Breakfast,Curd,Britannia,225.88,361,76,0,135.12,37.43,1
+PROD00139,Britannia Curd 500g,Dairy & Breakfast,Curd,Britannia,192.31,228,24,0,35.69,15.65,1
+PROD00140,Britannia Curd 1kg,Dairy & Breakfast,Curd,Britannia,115.08,141,27,0,25.92,18.38,1
+PROD00141,Amul Butter 100g,Dairy & Breakfast,Butter,Amul,140.03,231,47,0,90.97,39.38,1
+PROD00142,Amul Butter 200g,Dairy & Breakfast,Butter,Amul,184.13,230,36,0,45.87,19.94,1
+PROD00143,Amul Butter 250g,Dairy & Breakfast,Butter,Amul,99.81,156,18,0,56.19,36.02,1
+PROD00144,Amul Butter 500g,Dairy & Breakfast,Butter,Amul,175.88,215,65,0,39.12,18.2,1
+PROD00145,Amul Butter 1kg,Dairy & Breakfast,Butter,Amul,86.44,133,63,0,46.56,35.01,1
+PROD00146,Mother Dairy Butter 100g,Dairy & Breakfast,Butter,Mother Dairy,134.58,199,34,0,64.42,32.37,1
+PROD00147,Mother Dairy Butter 200g,Dairy & Breakfast,Butter,Mother Dairy,81.19,134,29,0,52.81,39.41,1
+PROD00148,Mother Dairy Butter 250g,Dairy & Breakfast,Butter,Mother Dairy,152.78,224,13,0,71.22,31.79,1
+PROD00149,Mother Dairy Butter 500g,Dairy & Breakfast,Butter,Mother Dairy,111.42,162,70,0,50.58,31.22,1
+PROD00150,Mother Dairy Butter 1kg,Dairy & Breakfast,Butter,Mother Dairy,172.45,224,73,0,51.55,23.01,1
+PROD00151,Gokul Butter 100g,Dairy & Breakfast,Butter,Gokul,157.78,189,19,0,31.22,16.52,1
+PROD00152,Gokul Butter 200g,Dairy & Breakfast,Butter,Gokul,98.63,153,38,0,54.37,35.54,1
+PROD00153,Gokul Butter 250g,Dairy & Breakfast,Butter,Gokul,24.46,39,60,0,14.54,37.28,1
+PROD00154,Gokul Butter 500g,Dairy & Breakfast,Butter,Gokul,153.3,196,45,0,42.7,21.79,1
+PROD00155,Gokul Butter 1kg,Dairy & Breakfast,Butter,Gokul,182.63,243,70,0,60.37,24.84,1
+PROD00156,Britannia Butter 100g,Dairy & Breakfast,Butter,Britannia,55.01,79,78,0,23.99,30.37,1
+PROD00157,Britannia Butter 200g,Dairy & Breakfast,Butter,Britannia,77.65,117,60,0,39.35,33.63,1
+PROD00158,Britannia Butter 250g,Dairy & Breakfast,Butter,Britannia,14.6,20,73,0,5.4,27.0,1
+PROD00159,Britannia Butter 500g,Dairy & Breakfast,Butter,Britannia,289.33,371,90,0,81.67,22.01,1
+PROD00160,Britannia Butter 1kg,Dairy & Breakfast,Butter,Britannia,82.93,120,13,0,37.07,30.89,1
+PROD00161,Amul Paneer 100g,Dairy & Breakfast,Paneer,Amul,298.87,360,84,0,61.13,16.98,1
+PROD00162,Amul Paneer 200g,Dairy & Breakfast,Paneer,Amul,137.85,180,20,0,42.15,23.42,1
+PROD00163,Amul Paneer 250g,Dairy & Breakfast,Paneer,Amul,320.1,388,69,0,67.9,17.5,1
+PROD00164,Amul Paneer 500g,Dairy & Breakfast,Paneer,Amul,136.48,178,46,0,41.52,23.33,1
+PROD00165,Amul Paneer 1kg,Dairy & Breakfast,Paneer,Amul,174.99,226,75,0,51.01,22.57,1
+PROD00166,Mother Dairy Paneer 100g,Dairy & Breakfast,Paneer,Mother Dairy,55.08,85,90,0,29.92,35.2,1
+PROD00167,Mother Dairy Paneer 200g,Dairy & Breakfast,Paneer,Mother Dairy,164.64,214,27,0,49.36,23.07,1
+PROD00168,Mother Dairy Paneer 250g,Dairy & Breakfast,Paneer,Mother Dairy,248.66,335,56,0,86.34,25.77,1
+PROD00169,Mother Dairy Paneer 500g,Dairy & Breakfast,Paneer,Mother Dairy,242.53,300,43,0,57.47,19.16,1
+PROD00170,Mother Dairy Paneer 1kg,Dairy & Breakfast,Paneer,Mother Dairy,108.32,166,79,0,57.68,34.75,1
+PROD00171,Gokul Paneer 100g,Dairy & Breakfast,Paneer,Gokul,252.01,330,64,0,77.99,23.63,1
+PROD00172,Gokul Paneer 200g,Dairy & Breakfast,Paneer,Gokul,174.79,246,32,0,71.21,28.95,1
+PROD00173,Gokul Paneer 250g,Dairy & Breakfast,Paneer,Gokul,201.84,281,26,0,79.16,28.17,1
+PROD00174,Gokul Paneer 500g,Dairy & Breakfast,Paneer,Gokul,221.77,357,70,0,135.23,37.88,1
+PROD00175,Gokul Paneer 1kg,Dairy & Breakfast,Paneer,Gokul,272.21,359,47,0,86.79,24.18,1
+PROD00176,Britannia Paneer 100g,Dairy & Breakfast,Paneer,Britannia,53.91,67,35,0,13.09,19.54,1
+PROD00177,Britannia Paneer 200g,Dairy & Breakfast,Paneer,Britannia,246.65,364,30,0,117.35,32.24,1
+PROD00178,Britannia Paneer 250g,Dairy & Breakfast,Paneer,Britannia,57.58,95,36,0,37.42,39.39,1
+PROD00179,Britannia Paneer 500g,Dairy & Breakfast,Paneer,Britannia,197.99,263,14,0,65.01,24.72,1
+PROD00180,Britannia Paneer 1kg,Dairy & Breakfast,Paneer,Britannia,178.01,253,85,0,74.99,29.64,1
+PROD00181,Amul Cheese 100g,Dairy & Breakfast,Cheese,Amul,203.66,314,54,0,110.34,35.14,1
+PROD00182,Amul Cheese 200g,Dairy & Breakfast,Cheese,Amul,191.08,273,23,0,81.92,30.01,1
+PROD00183,Amul Cheese 250g,Dairy & Breakfast,Cheese,Amul,274.03,355,18,0,80.97,22.81,1
+PROD00184,Amul Cheese 500g,Dairy & Breakfast,Cheese,Amul,155.17,237,71,0,81.83,34.53,1
+PROD00185,Amul Cheese 1kg,Dairy & Breakfast,Cheese,Amul,157.43,257,36,0,99.57,38.74,1
+PROD00186,Mother Dairy Cheese 100g,Dairy & Breakfast,Cheese,Mother Dairy,58.56,82,64,0,23.44,28.59,1
+PROD00187,Mother Dairy Cheese 200g,Dairy & Breakfast,Cheese,Mother Dairy,264.53,361,76,0,96.47,26.72,1
+PROD00188,Mother Dairy Cheese 250g,Dairy & Breakfast,Cheese,Mother Dairy,220.1,324,61,0,103.9,32.07,1
+PROD00189,Mother Dairy Cheese 500g,Dairy & Breakfast,Cheese,Mother Dairy,267.65,333,69,0,65.35,19.62,1
+PROD00190,Mother Dairy Cheese 1kg,Dairy & Breakfast,Cheese,Mother Dairy,192.22,238,75,0,45.78,19.24,1
+PROD00191,Gokul Cheese 100g,Dairy & Breakfast,Cheese,Gokul,204.43,248,65,0,43.57,17.57,1
+PROD00192,Gokul Cheese 200g,Dairy & Breakfast,Cheese,Gokul,166.2,250,36,0,83.8,33.52,1
+PROD00193,Gokul Cheese 250g,Dairy & Breakfast,Cheese,Gokul,231.59,346,71,0,114.41,33.07,1
+PROD00194,Gokul Cheese 500g,Dairy & Breakfast,Cheese,Gokul,202.79,268,40,0,65.21,24.33,1
+PROD00195,Gokul Cheese 1kg,Dairy & Breakfast,Cheese,Gokul,151.75,245,41,0,93.25,38.06,1
+PROD00196,Britannia Cheese 100g,Dairy & Breakfast,Cheese,Britannia,93.51,140,45,0,46.49,33.21,1
+PROD00197,Britannia Cheese 200g,Dairy & Breakfast,Cheese,Britannia,183.56,296,24,0,112.44,37.99,1
+PROD00198,Britannia Cheese 250g,Dairy & Breakfast,Cheese,Britannia,96.01,138,24,0,41.99,30.43,1
+PROD00199,Britannia Cheese 500g,Dairy & Breakfast,Cheese,Britannia,248.98,381,58,0,132.02,34.65,1
+PROD00200,Britannia Cheese 1kg,Dairy & Breakfast,Cheese,Britannia,155.66,228,64,0,72.34,31.73,1
+PROD00201,Haldiram Chips 50g,Snacks,Chips,Haldiram,71.41,116,166,0,44.59,38.44,0
+PROD00202,Haldiram Chips 100g,Snacks,Chips,Haldiram,81.59,117,158,0,35.41,30.26,0
+PROD00203,Haldiram Chips 200g,Snacks,Chips,Haldiram,133.01,159,62,0,25.99,16.35,0
+PROD00204,Haldiram Chips 250g,Snacks,Chips,Haldiram,187.82,229,133,0,41.18,17.98,0
+PROD00205,Haldiram Chips 500g,Snacks,Chips,Haldiram,76.96,107,180,0,30.04,28.07,0
+PROD00206,Parle Chips 50g,Snacks,Chips,Parle,67.47,100,109,0,32.53,32.53,0
+PROD00207,Parle Chips 100g,Snacks,Chips,Parle,187.62,228,166,0,40.38,17.71,0
+PROD00208,Parle Chips 200g,Snacks,Chips,Parle,85.94,117,154,0,31.06,26.55,0
+PROD00209,Parle Chips 250g,Snacks,Chips,Parle,119.2,149,174,0,29.8,20.0,0
+PROD00210,Parle Chips 500g,Snacks,Chips,Parle,47.66,66,94,0,18.34,27.79,0
+PROD00211,Britannia Chips 50g,Snacks,Chips,Britannia,87.29,121,109,0,33.71,27.86,0
+PROD00212,Britannia Chips 100g,Snacks,Chips,Britannia,73.65,96,162,0,22.35,23.28,0
+PROD00213,Britannia Chips 200g,Snacks,Chips,Britannia,88.26,113,167,0,24.74,21.89,0
+PROD00214,Britannia Chips 250g,Snacks,Chips,Britannia,107.06,129,139,0,21.94,17.01,0
+PROD00215,Britannia Chips 500g,Snacks,Chips,Britannia,88.58,146,110,0,57.42,39.33,0
+PROD00216,Balaji Chips 50g,Snacks,Chips,Balaji,119.32,161,63,0,41.68,25.89,0
+PROD00217,Balaji Chips 100g,Snacks,Chips,Balaji,23.58,31,77,0,7.42,23.94,0
+PROD00218,Balaji Chips 200g,Snacks,Chips,Balaji,165.26,231,66,0,65.74,28.46,0
+PROD00219,Balaji Chips 250g,Snacks,Chips,Balaji,52.8,76,87,0,23.2,30.53,0
+PROD00220,Balaji Chips 500g,Snacks,Chips,Balaji,85.9,126,157,0,40.1,31.83,0
+PROD00221,Haldiram Biscuits 50g,Snacks,Biscuits,Haldiram,163.27,235,156,0,71.73,30.52,0
+PROD00222,Haldiram Biscuits 100g,Snacks,Biscuits,Haldiram,156.6,222,166,0,65.4,29.46,0
+PROD00223,Haldiram Biscuits 200g,Snacks,Biscuits,Haldiram,21.53,30,155,0,8.47,28.23,0
+PROD00224,Haldiram Biscuits 250g,Snacks,Biscuits,Haldiram,90.73,148,104,0,57.27,38.7,0
+PROD00225,Haldiram Biscuits 500g,Snacks,Biscuits,Haldiram,51.09,67,159,0,15.91,23.75,0
+PROD00226,Parle Biscuits 50g,Snacks,Biscuits,Parle,107.37,176,63,0,68.63,38.99,0
+PROD00227,Parle Biscuits 100g,Snacks,Biscuits,Parle,47.44,73,62,0,25.56,35.01,0
+PROD00228,Parle Biscuits 200g,Snacks,Biscuits,Parle,107.84,169,76,0,61.16,36.19,0
+PROD00229,Parle Biscuits 250g,Snacks,Biscuits,Parle,100.52,131,132,0,30.48,23.27,0
+PROD00230,Parle Biscuits 500g,Snacks,Biscuits,Parle,46.56,65,92,0,18.44,28.37,0
+PROD00231,Britannia Biscuits 50g,Snacks,Biscuits,Britannia,142.6,206,137,0,63.4,30.78,0
+PROD00232,Britannia Biscuits 100g,Snacks,Biscuits,Britannia,138.75,165,151,0,26.25,15.91,0
+PROD00233,Britannia Biscuits 200g,Snacks,Biscuits,Britannia,30.98,39,80,0,8.02,20.56,0
+PROD00234,Britannia Biscuits 250g,Snacks,Biscuits,Britannia,55.81,89,63,0,33.19,37.29,0
+PROD00235,Britannia Biscuits 500g,Snacks,Biscuits,Britannia,167.46,247,146,0,79.54,32.2,0
+PROD00236,Balaji Biscuits 50g,Snacks,Biscuits,Balaji,203.17,242,110,0,38.83,16.05,0
+PROD00237,Balaji Biscuits 100g,Snacks,Biscuits,Balaji,125.37,193,135,0,67.63,35.04,0
+PROD00238,Balaji Biscuits 200g,Snacks,Biscuits,Balaji,150.22,186,91,0,35.78,19.24,0
+PROD00239,Balaji Biscuits 250g,Snacks,Biscuits,Balaji,27.87,36,98,0,8.13,22.58,0
+PROD00240,Balaji Biscuits 500g,Snacks,Biscuits,Balaji,175.03,227,163,0,51.97,22.89,0
+PROD00241,Haldiram Namkeen 50g,Snacks,Namkeen,Haldiram,31.96,40,132,0,8.04,20.1,0
+PROD00242,Haldiram Namkeen 100g,Snacks,Namkeen,Haldiram,128.16,210,128,0,81.84,38.97,0
+PROD00243,Haldiram Namkeen 200g,Snacks,Namkeen,Haldiram,91.08,119,68,0,27.92,23.46,0
+PROD00244,Haldiram Namkeen 250g,Snacks,Namkeen,Haldiram,105.9,139,61,0,33.1,23.81,0
+PROD00245,Haldiram Namkeen 500g,Snacks,Namkeen,Haldiram,160.04,227,122,0,66.96,29.5,0
+PROD00246,Parle Namkeen 50g,Snacks,Namkeen,Parle,26.21,37,106,0,10.79,29.16,0
+PROD00247,Parle Namkeen 100g,Snacks,Namkeen,Parle,141.54,172,118,0,30.46,17.71,0
+PROD00248,Parle Namkeen 200g,Snacks,Namkeen,Parle,121.91,191,82,0,69.09,36.17,0
+PROD00249,Parle Namkeen 250g,Snacks,Namkeen,Parle,143.9,197,143,0,53.1,26.95,0
+PROD00250,Parle Namkeen 500g,Snacks,Namkeen,Parle,59.56,79,177,0,19.44,24.61,0
+PROD00251,Britannia Namkeen 50g,Snacks,Namkeen,Britannia,116.67,147,119,0,30.33,20.63,0
+PROD00252,Britannia Namkeen 100g,Snacks,Namkeen,Britannia,97.58,121,135,0,23.42,19.36,0
+PROD00253,Britannia Namkeen 200g,Snacks,Namkeen,Britannia,53.08,78,91,0,24.92,31.95,0
+PROD00254,Britannia Namkeen 250g,Snacks,Namkeen,Britannia,185.07,222,95,0,36.93,16.64,0
+PROD00255,Britannia Namkeen 500g,Snacks,Namkeen,Britannia,167.48,235,156,0,67.52,28.73,0
+PROD00256,Balaji Namkeen 50g,Snacks,Namkeen,Balaji,95.04,128,145,0,32.96,25.75,0
+PROD00257,Balaji Namkeen 100g,Snacks,Namkeen,Balaji,73.2,107,123,0,33.8,31.59,0
+PROD00258,Balaji Namkeen 200g,Snacks,Namkeen,Balaji,154.64,227,122,0,72.36,31.88,0
+PROD00259,Balaji Namkeen 250g,Snacks,Namkeen,Balaji,44.08,64,93,0,19.92,31.13,0
+PROD00260,Balaji Namkeen 500g,Snacks,Namkeen,Balaji,64.98,97,136,0,32.02,33.01,0
+PROD00261,Haldiram Cookies 50g,Snacks,Cookies,Haldiram,154.99,189,131,0,34.01,17.99,0
+PROD00262,Haldiram Cookies 100g,Snacks,Cookies,Haldiram,8.75,12,84,0,3.25,27.08,0
+PROD00263,Haldiram Cookies 200g,Snacks,Cookies,Haldiram,20.47,31,112,0,10.53,33.97,0
+PROD00264,Haldiram Cookies 250g,Snacks,Cookies,Haldiram,99.74,135,90,0,35.26,26.12,0
+PROD00265,Haldiram Cookies 500g,Snacks,Cookies,Haldiram,133.74,186,151,0,52.26,28.1,0
+PROD00266,Parle Cookies 50g,Snacks,Cookies,Parle,96.13,135,62,0,38.87,28.79,0
+PROD00267,Parle Cookies 100g,Snacks,Cookies,Parle,22.23,33,111,0,10.77,32.64,0
+PROD00268,Parle Cookies 200g,Snacks,Cookies,Parle,123.57,187,144,0,63.43,33.92,0
+PROD00269,Parle Cookies 250g,Snacks,Cookies,Parle,109.38,158,130,0,48.62,30.77,0
+PROD00270,Parle Cookies 500g,Snacks,Cookies,Parle,99.46,145,155,0,45.54,31.41,0
+PROD00271,Britannia Cookies 50g,Snacks,Cookies,Britannia,102.4,150,149,0,47.6,31.73,0
+PROD00272,Britannia Cookies 100g,Snacks,Cookies,Britannia,84.13,126,92,0,41.87,33.23,0
+PROD00273,Britannia Cookies 200g,Snacks,Cookies,Britannia,43.48,69,84,0,25.52,36.99,0
+PROD00274,Britannia Cookies 250g,Snacks,Cookies,Britannia,56.69,90,128,0,33.31,37.01,0
+PROD00275,Britannia Cookies 500g,Snacks,Cookies,Britannia,158.37,205,84,0,46.63,22.75,0
+PROD00276,Balaji Cookies 50g,Snacks,Cookies,Balaji,51.0,65,95,0,14.0,21.54,0
+PROD00277,Balaji Cookies 100g,Snacks,Cookies,Balaji,145.74,195,157,0,49.26,25.26,0
+PROD00278,Balaji Cookies 200g,Snacks,Cookies,Balaji,107.88,144,72,0,36.12,25.08,0
+PROD00279,Balaji Cookies 250g,Snacks,Cookies,Balaji,144.62,223,89,0,78.38,35.15,0
+PROD00280,Balaji Cookies 500g,Snacks,Cookies,Balaji,65.78,102,61,0,36.22,35.51,0
+PROD00281,Haldiram Popcorn 50g,Snacks,Popcorn,Haldiram,140.1,191,95,0,50.9,26.65,0
+PROD00282,Haldiram Popcorn 100g,Snacks,Popcorn,Haldiram,17.72,21,130,0,3.28,15.62,0
+PROD00283,Haldiram Popcorn 200g,Snacks,Popcorn,Haldiram,65.05,84,76,0,18.95,22.56,0
+PROD00284,Haldiram Popcorn 250g,Snacks,Popcorn,Haldiram,141.36,173,122,0,31.64,18.29,0
+PROD00285,Haldiram Popcorn 500g,Snacks,Popcorn,Haldiram,29.45,36,133,0,6.55,18.19,0
+PROD00286,Parle Popcorn 50g,Snacks,Popcorn,Parle,58.82,82,116,0,23.18,28.27,0
+PROD00287,Parle Popcorn 100g,Snacks,Popcorn,Parle,62.67,97,66,0,34.33,35.39,0
+PROD00288,Parle Popcorn 200g,Snacks,Popcorn,Parle,61.81,74,121,0,12.19,16.47,0
+PROD00289,Parle Popcorn 250g,Snacks,Popcorn,Parle,31.42,39,111,0,7.58,19.44,0
+PROD00290,Parle Popcorn 500g,Snacks,Popcorn,Parle,83.5,135,140,0,51.5,38.15,0
+PROD00291,Britannia Popcorn 50g,Snacks,Popcorn,Britannia,113.48,185,79,0,71.52,38.66,0
+PROD00292,Britannia Popcorn 100g,Snacks,Popcorn,Britannia,160.73,217,98,0,56.27,25.93,0
+PROD00293,Britannia Popcorn 200g,Snacks,Popcorn,Britannia,26.3,31,75,0,4.7,15.16,0
+PROD00294,Britannia Popcorn 250g,Snacks,Popcorn,Britannia,120.25,152,137,0,31.75,20.89,0
+PROD00295,Britannia Popcorn 500g,Snacks,Popcorn,Britannia,129.23,162,88,0,32.77,20.23,0
+PROD00296,Balaji Popcorn 50g,Snacks,Popcorn,Balaji,151.97,208,117,0,56.03,26.94,0
+PROD00297,Balaji Popcorn 100g,Snacks,Popcorn,Balaji,171.98,242,170,0,70.02,28.93,0
+PROD00298,Balaji Popcorn 200g,Snacks,Popcorn,Balaji,135.6,160,99,0,24.4,15.25,0
+PROD00299,Balaji Popcorn 250g,Snacks,Popcorn,Balaji,117.06,155,138,0,37.94,24.48,0
+PROD00300,Balaji Popcorn 500g,Snacks,Popcorn,Balaji,124.34,199,157,0,74.66,37.52,0
+PROD00301,Paper Boat Juice 200ml,Beverages,Juice,Paper Boat,51.43,68,225,0,16.57,24.37,0
+PROD00302,Paper Boat Juice 250ml,Beverages,Juice,Paper Boat,114.13,184,212,0,69.87,37.97,0
+PROD00303,Paper Boat Juice 500ml,Beverages,Juice,Paper Boat,43.54,59,170,0,15.46,26.2,0
+PROD00304,Paper Boat Juice 1L,Beverages,Juice,Paper Boat,10.53,15,330,0,4.47,29.8,0
+PROD00305,Paper Boat Juice 2L,Beverages,Juice,Paper Boat,54.13,89,237,0,34.87,39.18,0
+PROD00306,Real Juice 200ml,Beverages,Juice,Real,130.78,195,322,0,64.22,32.93,0
+PROD00307,Real Juice 250ml,Beverages,Juice,Real,25.47,33,225,0,7.53,22.82,0
+PROD00308,Real Juice 500ml,Beverages,Juice,Real,130.8,175,191,0,44.2,25.26,0
+PROD00309,Real Juice 1L,Beverages,Juice,Real,77.33,123,205,0,45.67,37.13,0
+PROD00310,Real Juice 2L,Beverages,Juice,Real,114.7,180,226,0,65.3,36.28,0
+PROD00311,B Natural Juice 200ml,Beverages,Juice,B Natural,31.51,51,174,0,19.49,38.22,0
+PROD00312,B Natural Juice 250ml,Beverages,Juice,B Natural,69.63,93,237,0,23.37,25.13,0
+PROD00313,B Natural Juice 500ml,Beverages,Juice,B Natural,80.15,127,245,0,46.85,36.89,0
+PROD00314,B Natural Juice 1L,Beverages,Juice,B Natural,135.92,194,229,0,58.08,29.94,0
+PROD00315,B Natural Juice 2L,Beverages,Juice,B Natural,105.1,143,314,0,37.9,26.5,0
+PROD00316,Fresh Sip Juice 200ml,Beverages,Juice,Fresh Sip,26.23,35,311,0,8.77,25.06,0
+PROD00317,Fresh Sip Juice 250ml,Beverages,Juice,Fresh Sip,72.84,97,103,0,24.16,24.91,0
+PROD00318,Fresh Sip Juice 500ml,Beverages,Juice,Fresh Sip,24.97,38,100,0,13.03,34.29,0
+PROD00319,Fresh Sip Juice 1L,Beverages,Juice,Fresh Sip,150.6,187,110,0,36.4,19.47,0
+PROD00320,Fresh Sip Juice 2L,Beverages,Juice,Fresh Sip,42.34,59,316,0,16.66,28.24,0
+PROD00321,Paper Boat Cold Drink 200ml,Beverages,Cold Drink,Paper Boat,55.5,86,313,0,30.5,35.47,0
+PROD00322,Paper Boat Cold Drink 250ml,Beverages,Cold Drink,Paper Boat,142.23,177,136,0,34.77,19.64,0
+PROD00323,Paper Boat Cold Drink 500ml,Beverages,Cold Drink,Paper Boat,92.74,135,260,0,42.26,31.3,0
+PROD00324,Paper Boat Cold Drink 1L,Beverages,Cold Drink,Paper Boat,74.45,97,172,0,22.55,23.25,0
+PROD00325,Paper Boat Cold Drink 2L,Beverages,Cold Drink,Paper Boat,69.59,99,343,0,29.41,29.71,0
+PROD00326,Real Cold Drink 200ml,Beverages,Cold Drink,Real,67.38,88,295,0,20.62,23.43,0
+PROD00327,Real Cold Drink 250ml,Beverages,Cold Drink,Real,94.42,155,135,0,60.58,39.08,0
+PROD00328,Real Cold Drink 500ml,Beverages,Cold Drink,Real,62.99,95,149,0,32.01,33.69,0
+PROD00329,Real Cold Drink 1L,Beverages,Cold Drink,Real,96.31,118,90,0,21.69,18.38,0
+PROD00330,Real Cold Drink 2L,Beverages,Cold Drink,Real,149.57,183,326,0,33.43,18.27,0
+PROD00331,B Natural Cold Drink 200ml,Beverages,Cold Drink,B Natural,73.63,120,355,0,46.37,38.64,0
+PROD00332,B Natural Cold Drink 250ml,Beverages,Cold Drink,B Natural,80.86,107,345,0,26.14,24.43,0
+PROD00333,B Natural Cold Drink 500ml,Beverages,Cold Drink,B Natural,124.34,175,116,0,50.66,28.95,0
+PROD00334,B Natural Cold Drink 1L,Beverages,Cold Drink,B Natural,44.67,67,157,0,22.33,33.33,0
+PROD00335,B Natural Cold Drink 2L,Beverages,Cold Drink,B Natural,62.44,88,338,0,25.56,29.05,0
+PROD00336,Fresh Sip Cold Drink 200ml,Beverages,Cold Drink,Fresh Sip,27.93,46,212,0,18.07,39.28,0
+PROD00337,Fresh Sip Cold Drink 250ml,Beverages,Cold Drink,Fresh Sip,125.36,196,97,0,70.64,36.04,0
+PROD00338,Fresh Sip Cold Drink 500ml,Beverages,Cold Drink,Fresh Sip,109.51,156,205,0,46.49,29.8,0
+PROD00339,Fresh Sip Cold Drink 1L,Beverages,Cold Drink,Fresh Sip,31.48,44,150,0,12.52,28.45,0
+PROD00340,Fresh Sip Cold Drink 2L,Beverages,Cold Drink,Fresh Sip,145.45,180,345,0,34.55,19.19,0
+PROD00341,Paper Boat Soda 200ml,Beverages,Soda,Paper Boat,133.25,198,229,0,64.75,32.7,0
+PROD00342,Paper Boat Soda 250ml,Beverages,Soda,Paper Boat,97.85,121,331,0,23.15,19.13,0
+PROD00343,Paper Boat Soda 500ml,Beverages,Soda,Paper Boat,54.99,77,164,0,22.01,28.58,0
+PROD00344,Paper Boat Soda 1L,Beverages,Soda,Paper Boat,73.18,113,350,0,39.82,35.24,0
+PROD00345,Paper Boat Soda 2L,Beverages,Soda,Paper Boat,39.98,49,231,0,9.02,18.41,0
+PROD00346,Real Soda 200ml,Beverages,Soda,Real,82.88,121,349,0,38.12,31.5,0
+PROD00347,Real Soda 250ml,Beverages,Soda,Real,66.83,83,234,0,16.17,19.48,0
+PROD00348,Real Soda 500ml,Beverages,Soda,Real,134.93,200,340,0,65.07,32.53,0
+PROD00349,Real Soda 1L,Beverages,Soda,Real,37.72,53,337,0,15.28,28.83,0
+PROD00350,Real Soda 2L,Beverages,Soda,Real,70.36,103,283,0,32.64,31.69,0
+PROD00351,B Natural Soda 200ml,Beverages,Soda,B Natural,109.15,131,186,0,21.85,16.68,0
+PROD00352,B Natural Soda 250ml,Beverages,Soda,B Natural,127.32,193,286,0,65.68,34.03,0
+PROD00353,B Natural Soda 500ml,Beverages,Soda,B Natural,60.24,74,300,0,13.76,18.59,0
+PROD00354,B Natural Soda 1L,Beverages,Soda,B Natural,17.67,26,332,0,8.33,32.04,0
+PROD00355,B Natural Soda 2L,Beverages,Soda,B Natural,161.53,195,285,0,33.47,17.16,0
+PROD00356,Fresh Sip Soda 200ml,Beverages,Soda,Fresh Sip,95.72,113,167,0,17.28,15.29,0
+PROD00357,Fresh Sip Soda 250ml,Beverages,Soda,Fresh Sip,118.61,141,154,0,22.39,15.88,0
+PROD00358,Fresh Sip Soda 500ml,Beverages,Soda,Fresh Sip,120.31,143,259,0,22.69,15.87,0
+PROD00359,Fresh Sip Soda 1L,Beverages,Soda,Fresh Sip,32.74,40,315,0,7.26,18.15,0
+PROD00360,Fresh Sip Soda 2L,Beverages,Soda,Fresh Sip,29.26,40,323,0,10.74,26.85,0
+PROD00361,Paper Boat Energy Drink 200ml,Beverages,Energy Drink,Paper Boat,14.05,18,299,0,3.95,21.94,0
+PROD00362,Paper Boat Energy Drink 250ml,Beverages,Energy Drink,Paper Boat,153.33,182,128,0,28.67,15.75,0
+PROD00363,Paper Boat Energy Drink 500ml,Beverages,Energy Drink,Paper Boat,107.38,135,225,0,27.62,20.46,0
+PROD00364,Paper Boat Energy Drink 1L,Beverages,Energy Drink,Paper Boat,76.34,101,293,0,24.66,24.42,0
+PROD00365,Paper Boat Energy Drink 2L,Beverages,Energy Drink,Paper Boat,112.23,181,258,0,68.77,37.99,0
+PROD00366,Real Energy Drink 200ml,Beverages,Energy Drink,Real,152.37,187,284,0,34.63,18.52,0
+PROD00367,Real Energy Drink 250ml,Beverages,Energy Drink,Real,72.64,96,339,0,23.36,24.33,0
+PROD00368,Real Energy Drink 500ml,Beverages,Energy Drink,Real,93.17,153,125,0,59.83,39.1,0
+PROD00369,Real Energy Drink 1L,Beverages,Energy Drink,Real,56.83,75,237,0,18.17,24.23,0
+PROD00370,Real Energy Drink 2L,Beverages,Energy Drink,Real,57.43,73,312,0,15.57,21.33,0
+PROD00371,B Natural Energy Drink 200ml,Beverages,Energy Drink,B Natural,31.6,40,141,0,8.4,21.0,0
+PROD00372,B Natural Energy Drink 250ml,Beverages,Energy Drink,B Natural,82.12,128,243,0,45.88,35.84,0
+PROD00373,B Natural Energy Drink 500ml,Beverages,Energy Drink,B Natural,13.45,22,118,0,8.55,38.86,0
+PROD00374,B Natural Energy Drink 1L,Beverages,Energy Drink,B Natural,62.07,90,310,0,27.93,31.03,0
+PROD00375,B Natural Energy Drink 2L,Beverages,Energy Drink,B Natural,34.37,52,300,0,17.63,33.9,0
+PROD00376,Fresh Sip Energy Drink 200ml,Beverages,Energy Drink,Fresh Sip,122.5,159,182,0,36.5,22.96,0
+PROD00377,Fresh Sip Energy Drink 250ml,Beverages,Energy Drink,Fresh Sip,37.34,58,285,0,20.66,35.62,0
+PROD00378,Fresh Sip Energy Drink 500ml,Beverages,Energy Drink,Fresh Sip,133.35,173,344,0,39.65,22.92,0
+PROD00379,Fresh Sip Energy Drink 1L,Beverages,Energy Drink,Fresh Sip,104.27,164,326,0,59.73,36.42,0
+PROD00380,Fresh Sip Energy Drink 2L,Beverages,Energy Drink,Fresh Sip,118.1,178,220,0,59.9,33.65,0
+PROD00381,Paper Boat Water 200ml,Beverages,Water,Paper Boat,111.43,185,328,0,73.57,39.77,0
+PROD00382,Paper Boat Water 250ml,Beverages,Water,Paper Boat,67.71,88,170,0,20.29,23.06,0
+PROD00383,Paper Boat Water 500ml,Beverages,Water,Paper Boat,23.44,33,266,0,9.56,28.97,0
+PROD00384,Paper Boat Water 1L,Beverages,Water,Paper Boat,111.34,165,307,0,53.66,32.52,0
+PROD00385,Paper Boat Water 2L,Beverages,Water,Paper Boat,126.54,191,244,0,64.46,33.75,0
+PROD00386,Real Water 200ml,Beverages,Water,Real,55.24,65,337,0,9.76,15.02,0
+PROD00387,Real Water 250ml,Beverages,Water,Real,27.69,42,273,0,14.31,34.07,0
+PROD00388,Real Water 500ml,Beverages,Water,Real,109.18,162,241,0,52.82,32.6,0
+PROD00389,Real Water 1L,Beverages,Water,Real,16.89,20,292,0,3.11,15.55,0
+PROD00390,Real Water 2L,Beverages,Water,Real,51.17,85,115,0,33.83,39.8,0
+PROD00391,B Natural Water 200ml,Beverages,Water,B Natural,133.67,170,236,0,36.33,21.37,0
+PROD00392,B Natural Water 250ml,Beverages,Water,B Natural,54.88,73,270,0,18.12,24.82,0
+PROD00393,B Natural Water 500ml,Beverages,Water,B Natural,53.9,71,218,0,17.1,24.08,0
+PROD00394,B Natural Water 1L,Beverages,Water,B Natural,148.31,188,160,0,39.69,21.11,0
+PROD00395,B Natural Water 2L,Beverages,Water,B Natural,109.25,175,110,0,65.75,37.57,0
+PROD00396,Fresh Sip Water 200ml,Beverages,Water,Fresh Sip,74.93,94,107,0,19.07,20.29,0
+PROD00397,Fresh Sip Water 250ml,Beverages,Water,Fresh Sip,112.67,163,157,0,50.33,30.88,0
+PROD00398,Fresh Sip Water 500ml,Beverages,Water,Fresh Sip,31.44,38,257,0,6.56,17.26,0
+PROD00399,Fresh Sip Water 1L,Beverages,Water,Fresh Sip,77.91,121,157,0,43.09,35.61,0
+PROD00400,Fresh Sip Water 2L,Beverages,Water,Fresh Sip,125.32,153,277,0,27.68,18.09,0
+PROD00401,Tata Sampann Rice 250g,Grocery,Rice,Tata Sampann,408.43,563,249,0,154.57,27.45,0
+PROD00402,Tata Sampann Rice 500g,Grocery,Rice,Tata Sampann,124.88,188,303,0,63.12,33.57,0
+PROD00403,Tata Sampann Rice 1kg,Grocery,Rice,Tata Sampann,253.3,322,266,0,68.7,21.34,0
+PROD00404,Tata Sampann Rice 2kg,Grocery,Rice,Tata Sampann,98.24,137,199,0,38.76,28.29,0
+PROD00405,Tata Sampann Rice 5kg,Grocery,Rice,Tata Sampann,129.32,164,237,0,34.68,21.15,0
+PROD00406,Fortune Rice 250g,Grocery,Rice,Fortune,556.11,712,281,0,155.89,21.89,0
+PROD00407,Fortune Rice 500g,Grocery,Rice,Fortune,407.95,590,281,0,182.05,30.86,0
+PROD00408,Fortune Rice 1kg,Grocery,Rice,Fortune,22.65,34,211,0,11.35,33.38,0
+PROD00409,Fortune Rice 2kg,Grocery,Rice,Fortune,335.69,485,352,0,149.31,30.79,0
+PROD00410,Fortune Rice 5kg,Grocery,Rice,Fortune,214.89,288,343,0,73.11,25.39,0
+PROD00411,Aashirvaad Rice 250g,Grocery,Rice,Aashirvaad,250.83,400,239,0,149.17,37.29,0
+PROD00412,Aashirvaad Rice 500g,Grocery,Rice,Aashirvaad,304.34,502,323,0,197.66,39.37,0
+PROD00413,Aashirvaad Rice 1kg,Grocery,Rice,Aashirvaad,294.23,355,236,0,60.77,17.12,0
+PROD00414,Aashirvaad Rice 2kg,Grocery,Rice,Aashirvaad,420.59,683,298,0,262.41,38.42,0
+PROD00415,Aashirvaad Rice 5kg,Grocery,Rice,Aashirvaad,497.88,737,284,0,239.12,32.45,0
+PROD00416,Daily Fresh Rice 250g,Grocery,Rice,Daily Fresh,88.26,139,189,0,50.74,36.5,0
+PROD00417,Daily Fresh Rice 500g,Grocery,Rice,Daily Fresh,281.01,331,209,0,49.99,15.1,0
+PROD00418,Daily Fresh Rice 1kg,Grocery,Rice,Daily Fresh,78.39,119,317,0,40.61,34.13,0
+PROD00419,Daily Fresh Rice 2kg,Grocery,Rice,Daily Fresh,110.15,158,274,0,47.85,30.28,0
+PROD00420,Daily Fresh Rice 5kg,Grocery,Rice,Daily Fresh,591.17,706,358,0,114.83,16.26,0
+PROD00421,Tata Sampann Dal 250g,Grocery,Dal,Tata Sampann,403.84,573,219,0,169.16,29.52,0
+PROD00422,Tata Sampann Dal 500g,Grocery,Dal,Tata Sampann,339.1,444,305,0,104.9,23.63,0
+PROD00423,Tata Sampann Dal 1kg,Grocery,Dal,Tata Sampann,456.32,650,251,0,193.68,29.8,0
+PROD00424,Tata Sampann Dal 2kg,Grocery,Dal,Tata Sampann,40.95,53,235,0,12.05,22.74,0
+PROD00425,Tata Sampann Dal 5kg,Grocery,Dal,Tata Sampann,337.1,474,240,0,136.9,28.88,0
+PROD00426,Fortune Dal 250g,Grocery,Dal,Fortune,244.31,391,355,0,146.69,37.52,0
+PROD00427,Fortune Dal 500g,Grocery,Dal,Fortune,291.5,396,345,0,104.5,26.39,0
+PROD00428,Fortune Dal 1kg,Grocery,Dal,Fortune,238.06,387,250,0,148.94,38.49,0
+PROD00429,Fortune Dal 2kg,Grocery,Dal,Fortune,180.2,214,296,0,33.8,15.79,0
+PROD00430,Fortune Dal 5kg,Grocery,Dal,Fortune,86.52,113,344,0,26.48,23.43,0
+PROD00431,Aashirvaad Dal 250g,Grocery,Dal,Aashirvaad,505.02,674,185,0,168.98,25.07,0
+PROD00432,Aashirvaad Dal 500g,Grocery,Dal,Aashirvaad,56.57,71,242,0,14.43,20.32,0
+PROD00433,Aashirvaad Dal 1kg,Grocery,Dal,Aashirvaad,117.92,148,232,0,30.08,20.32,0
+PROD00434,Aashirvaad Dal 2kg,Grocery,Dal,Aashirvaad,72.67,90,321,0,17.33,19.26,0
+PROD00435,Aashirvaad Dal 5kg,Grocery,Dal,Aashirvaad,173.21,232,239,0,58.79,25.34,0
+PROD00436,Daily Fresh Dal 250g,Grocery,Dal,Daily Fresh,282.52,356,332,0,73.48,20.64,0
+PROD00437,Daily Fresh Dal 500g,Grocery,Dal,Daily Fresh,14.73,22,217,0,7.27,33.05,0
+PROD00438,Daily Fresh Dal 1kg,Grocery,Dal,Daily Fresh,112.46,153,224,0,40.54,26.5,0
+PROD00439,Daily Fresh Dal 2kg,Grocery,Dal,Daily Fresh,101.01,132,186,0,30.99,23.48,0
+PROD00440,Daily Fresh Dal 5kg,Grocery,Dal,Daily Fresh,92.97,154,240,0,61.03,39.63,0
+PROD00441,Tata Sampann Sugar 250g,Grocery,Sugar,Tata Sampann,423.55,622,224,0,198.45,31.91,0
+PROD00442,Tata Sampann Sugar 500g,Grocery,Sugar,Tata Sampann,178.41,291,287,0,112.59,38.69,0
+PROD00443,Tata Sampann Sugar 1kg,Grocery,Sugar,Tata Sampann,350.65,558,196,0,207.35,37.16,0
+PROD00444,Tata Sampann Sugar 2kg,Grocery,Sugar,Tata Sampann,361.02,507,272,0,145.98,28.79,0
+PROD00445,Tata Sampann Sugar 5kg,Grocery,Sugar,Tata Sampann,407.89,545,295,0,137.11,25.16,0
+PROD00446,Fortune Sugar 250g,Grocery,Sugar,Fortune,350.63,535,337,0,184.37,34.46,0
+PROD00447,Fortune Sugar 500g,Grocery,Sugar,Fortune,50.04,64,348,0,13.96,21.81,0
+PROD00448,Fortune Sugar 1kg,Grocery,Sugar,Fortune,373.5,553,344,0,179.5,32.46,0
+PROD00449,Fortune Sugar 2kg,Grocery,Sugar,Fortune,31.38,51,302,0,19.62,38.47,0
+PROD00450,Fortune Sugar 5kg,Grocery,Sugar,Fortune,304.53,431,207,0,126.47,29.34,0
+PROD00451,Aashirvaad Sugar 250g,Grocery,Sugar,Aashirvaad,406.17,522,293,0,115.83,22.19,0
+PROD00452,Aashirvaad Sugar 500g,Grocery,Sugar,Aashirvaad,78.36,95,262,0,16.64,17.52,0
+PROD00453,Aashirvaad Sugar 1kg,Grocery,Sugar,Aashirvaad,409.01,642,212,0,232.99,36.29,0
+PROD00454,Aashirvaad Sugar 2kg,Grocery,Sugar,Aashirvaad,227.58,301,329,0,73.42,24.39,0
+PROD00455,Aashirvaad Sugar 5kg,Grocery,Sugar,Aashirvaad,452.04,581,277,0,128.96,22.2,0
+PROD00456,Daily Fresh Sugar 250g,Grocery,Sugar,Daily Fresh,462.3,631,296,0,168.7,26.74,0
+PROD00457,Daily Fresh Sugar 500g,Grocery,Sugar,Daily Fresh,403.48,537,205,0,133.52,24.86,0
+PROD00458,Daily Fresh Sugar 1kg,Grocery,Sugar,Daily Fresh,463.91,738,347,0,274.09,37.14,0
+PROD00459,Daily Fresh Sugar 2kg,Grocery,Sugar,Daily Fresh,562.13,686,321,0,123.87,18.06,0
+PROD00460,Daily Fresh Sugar 5kg,Grocery,Sugar,Daily Fresh,618.81,758,290,0,139.19,18.36,0
+PROD00461,Tata Sampann Flour 250g,Grocery,Flour,Tata Sampann,396.21,482,285,0,85.79,17.8,0
+PROD00462,Tata Sampann Flour 500g,Grocery,Flour,Tata Sampann,296.12,367,282,0,70.88,19.31,0
+PROD00463,Tata Sampann Flour 1kg,Grocery,Flour,Tata Sampann,348.17,445,260,0,96.83,21.76,0
+PROD00464,Tata Sampann Flour 2kg,Grocery,Flour,Tata Sampann,309.91,457,245,0,147.09,32.19,0
+PROD00465,Tata Sampann Flour 5kg,Grocery,Flour,Tata Sampann,337.87,403,355,0,65.13,16.16,0
+PROD00466,Fortune Flour 250g,Grocery,Flour,Fortune,311.48,505,201,0,193.52,38.32,0
+PROD00467,Fortune Flour 500g,Grocery,Flour,Fortune,81.42,115,275,0,33.58,29.2,0
+PROD00468,Fortune Flour 1kg,Grocery,Flour,Fortune,113.08,153,330,0,39.92,26.09,0
+PROD00469,Fortune Flour 2kg,Grocery,Flour,Fortune,440.55,595,351,0,154.45,25.96,0
+PROD00470,Fortune Flour 5kg,Grocery,Flour,Fortune,101.89,145,350,0,43.11,29.73,0
+PROD00471,Aashirvaad Flour 250g,Grocery,Flour,Aashirvaad,556.12,788,364,0,231.88,29.43,0
+PROD00472,Aashirvaad Flour 500g,Grocery,Flour,Aashirvaad,60.63,72,333,0,11.37,15.79,0
+PROD00473,Aashirvaad Flour 1kg,Grocery,Flour,Aashirvaad,233.2,339,327,0,105.8,31.21,0
+PROD00474,Aashirvaad Flour 2kg,Grocery,Flour,Aashirvaad,352.07,539,348,0,186.93,34.68,0
+PROD00475,Aashirvaad Flour 5kg,Grocery,Flour,Aashirvaad,336.56,513,207,0,176.44,34.39,0
+PROD00476,Daily Fresh Flour 250g,Grocery,Flour,Daily Fresh,306.69,378,274,0,71.31,18.87,0
+PROD00477,Daily Fresh Flour 500g,Grocery,Flour,Daily Fresh,108.32,137,326,0,28.68,20.93,0
+PROD00478,Daily Fresh Flour 1kg,Grocery,Flour,Daily Fresh,201.25,251,323,0,49.75,19.82,0
+PROD00479,Daily Fresh Flour 2kg,Grocery,Flour,Daily Fresh,494.23,656,344,0,161.77,24.66,0
+PROD00480,Daily Fresh Flour 5kg,Grocery,Flour,Daily Fresh,357.87,590,348,0,232.13,39.34,0
+PROD00481,Tata Sampann Salt 250g,Grocery,Salt,Tata Sampann,486.81,730,226,0,243.19,33.31,0
+PROD00482,Tata Sampann Salt 500g,Grocery,Salt,Tata Sampann,231.93,299,259,0,67.07,22.43,0
+PROD00483,Tata Sampann Salt 1kg,Grocery,Salt,Tata Sampann,252.41,367,226,0,114.59,31.22,0
+PROD00484,Tata Sampann Salt 2kg,Grocery,Salt,Tata Sampann,123.1,166,282,0,42.9,25.84,0
+PROD00485,Tata Sampann Salt 5kg,Grocery,Salt,Tata Sampann,57.83,91,342,0,33.17,36.45,0
+PROD00486,Fortune Salt 250g,Grocery,Salt,Fortune,31.77,51,315,0,19.23,37.71,0
+PROD00487,Fortune Salt 500g,Grocery,Salt,Fortune,166.57,240,296,0,73.43,30.6,0
+PROD00488,Fortune Salt 1kg,Grocery,Salt,Fortune,235.92,369,259,0,133.08,36.07,0
+PROD00489,Fortune Salt 2kg,Grocery,Salt,Fortune,516.27,758,325,0,241.73,31.89,0
+PROD00490,Fortune Salt 5kg,Grocery,Salt,Fortune,391.38,630,193,0,238.62,37.88,0
+PROD00491,Aashirvaad Salt 250g,Grocery,Salt,Aashirvaad,114.44,179,338,0,64.56,36.07,0
+PROD00492,Aashirvaad Salt 500g,Grocery,Salt,Aashirvaad,53.79,70,249,0,16.21,23.16,0
+PROD00493,Aashirvaad Salt 1kg,Grocery,Salt,Aashirvaad,362.07,473,304,0,110.93,23.45,0
+PROD00494,Aashirvaad Salt 2kg,Grocery,Salt,Aashirvaad,455.44,641,249,0,185.56,28.95,0
+PROD00495,Aashirvaad Salt 5kg,Grocery,Salt,Aashirvaad,189.3,240,209,0,50.7,21.13,0
+PROD00496,Daily Fresh Salt 250g,Grocery,Salt,Daily Fresh,263.89,373,252,0,109.11,29.25,0
+PROD00497,Daily Fresh Salt 500g,Grocery,Salt,Daily Fresh,549.51,714,304,0,164.49,23.04,0
+PROD00498,Daily Fresh Salt 1kg,Grocery,Salt,Daily Fresh,428.63,559,191,0,130.37,23.32,0
+PROD00499,Daily Fresh Salt 2kg,Grocery,Salt,Daily Fresh,171.21,245,333,0,73.79,30.12,0
+PROD00500,Daily Fresh Salt 5kg,Grocery,Salt,Daily Fresh,45.75,76,257,0,30.25,39.8,0
+PROD00501,Dove Shampoo 50ml,Personal Care,Shampoo,Dove,194.79,246,495,0,51.21,20.82,0
+PROD00502,Dove Shampoo 100ml,Personal Care,Shampoo,Dove,222.34,326,368,0,103.66,31.8,0
+PROD00503,Dove Shampoo 200ml,Personal Care,Shampoo,Dove,424.06,539,454,0,114.94,21.32,0
+PROD00504,Dove Shampoo 250ml,Personal Care,Shampoo,Dove,112.6,162,725,0,49.4,30.49,0
+PROD00505,Dove Shampoo 500ml,Personal Care,Shampoo,Dove,192.14,265,707,0,72.86,27.49,0
+PROD00506,Nivea Shampoo 50ml,Personal Care,Shampoo,Nivea,242.26,392,386,0,149.74,38.2,0
+PROD00507,Nivea Shampoo 100ml,Personal Care,Shampoo,Nivea,287.83,476,404,0,188.17,39.53,0
+PROD00508,Nivea Shampoo 200ml,Personal Care,Shampoo,Nivea,260.38,350,658,0,89.62,25.61,0
+PROD00509,Nivea Shampoo 250ml,Personal Care,Shampoo,Nivea,345.15,444,578,0,98.85,22.26,0
+PROD00510,Nivea Shampoo 500ml,Personal Care,Shampoo,Nivea,204.99,326,375,0,121.01,37.12,0
+PROD00511,Himalaya Shampoo 50ml,Personal Care,Shampoo,Himalaya,232.75,362,681,0,129.25,35.7,0
+PROD00512,Himalaya Shampoo 100ml,Personal Care,Shampoo,Himalaya,404.81,501,550,0,96.19,19.2,0
+PROD00513,Himalaya Shampoo 200ml,Personal Care,Shampoo,Himalaya,85.1,120,419,0,34.9,29.08,0
+PROD00514,Himalaya Shampoo 250ml,Personal Care,Shampoo,Himalaya,197.79,279,570,0,81.21,29.11,0
+PROD00515,Himalaya Shampoo 500ml,Personal Care,Shampoo,Himalaya,350.73,566,523,0,215.27,38.03,0
+PROD00516,Care Plus Shampoo 50ml,Personal Care,Shampoo,Care Plus,247.08,377,451,0,129.92,34.46,0
+PROD00517,Care Plus Shampoo 100ml,Personal Care,Shampoo,Care Plus,78.58,108,423,0,29.42,27.24,0
+PROD00518,Care Plus Shampoo 200ml,Personal Care,Shampoo,Care Plus,416.85,573,543,0,156.15,27.25,0
+PROD00519,Care Plus Shampoo 250ml,Personal Care,Shampoo,Care Plus,304.14,389,695,0,84.86,21.81,0
+PROD00520,Care Plus Shampoo 500ml,Personal Care,Shampoo,Care Plus,119.29,181,439,0,61.71,34.09,0
+PROD00521,Dove Face Wash 50ml,Personal Care,Face Wash,Dove,189.6,292,673,0,102.4,35.07,0
+PROD00522,Dove Face Wash 100ml,Personal Care,Face Wash,Dove,146.95,186,700,0,39.05,20.99,0
+PROD00523,Dove Face Wash 200ml,Personal Care,Face Wash,Dove,68.94,107,686,0,38.06,35.57,0
+PROD00524,Dove Face Wash 250ml,Personal Care,Face Wash,Dove,383.05,535,653,0,151.95,28.4,0
+PROD00525,Dove Face Wash 500ml,Personal Care,Face Wash,Dove,376.67,489,654,0,112.33,22.97,0
+PROD00526,Nivea Face Wash 50ml,Personal Care,Face Wash,Nivea,293.78,360,686,0,66.22,18.39,0
+PROD00527,Nivea Face Wash 100ml,Personal Care,Face Wash,Nivea,225.12,353,399,0,127.88,36.23,0
+PROD00528,Nivea Face Wash 200ml,Personal Care,Face Wash,Nivea,362.38,510,520,0,147.62,28.95,0
+PROD00529,Nivea Face Wash 250ml,Personal Care,Face Wash,Nivea,232.58,311,545,0,78.42,25.22,0
+PROD00530,Nivea Face Wash 500ml,Personal Care,Face Wash,Nivea,339.58,549,601,0,209.42,38.15,0
+PROD00531,Himalaya Face Wash 50ml,Personal Care,Face Wash,Himalaya,299.83,492,553,0,192.17,39.06,0
+PROD00532,Himalaya Face Wash 100ml,Personal Care,Face Wash,Himalaya,200.0,323,411,0,123.0,38.08,0
+PROD00533,Himalaya Face Wash 200ml,Personal Care,Face Wash,Himalaya,382.17,549,662,0,166.83,30.39,0
+PROD00534,Himalaya Face Wash 250ml,Personal Care,Face Wash,Himalaya,500.62,597,386,0,96.38,16.14,0
+PROD00535,Himalaya Face Wash 500ml,Personal Care,Face Wash,Himalaya,405.36,490,657,0,84.64,17.27,0
+PROD00536,Care Plus Face Wash 50ml,Personal Care,Face Wash,Care Plus,151.04,222,608,0,70.96,31.96,0
+PROD00537,Care Plus Face Wash 100ml,Personal Care,Face Wash,Care Plus,346.28,543,396,0,196.72,36.23,0
+PROD00538,Care Plus Face Wash 200ml,Personal Care,Face Wash,Care Plus,307.3,491,540,0,183.7,37.41,0
+PROD00539,Care Plus Face Wash 250ml,Personal Care,Face Wash,Care Plus,84.23,116,453,0,31.77,27.39,0
+PROD00540,Care Plus Face Wash 500ml,Personal Care,Face Wash,Care Plus,46.34,70,589,0,23.66,33.8,0
+PROD00541,Dove Body Wash 50ml,Personal Care,Body Wash,Dove,350.16,479,677,0,128.84,26.9,0
+PROD00542,Dove Body Wash 100ml,Personal Care,Body Wash,Dove,132.67,192,509,0,59.33,30.9,0
+PROD00543,Dove Body Wash 200ml,Personal Care,Body Wash,Dove,299.13,426,538,0,126.87,29.78,0
+PROD00544,Dove Body Wash 250ml,Personal Care,Body Wash,Dove,66.18,83,696,0,16.82,20.27,0
+PROD00545,Dove Body Wash 500ml,Personal Care,Body Wash,Dove,229.33,372,413,0,142.67,38.35,0
+PROD00546,Nivea Body Wash 50ml,Personal Care,Body Wash,Nivea,285.19,425,701,0,139.81,32.9,0
+PROD00547,Nivea Body Wash 100ml,Personal Care,Body Wash,Nivea,125.05,183,663,0,57.95,31.67,0
+PROD00548,Nivea Body Wash 200ml,Personal Care,Body Wash,Nivea,144.28,174,523,0,29.72,17.08,0
+PROD00549,Nivea Body Wash 250ml,Personal Care,Body Wash,Nivea,272.49,431,727,0,158.51,36.78,0
+PROD00550,Nivea Body Wash 500ml,Personal Care,Body Wash,Nivea,78.58,116,557,0,37.42,32.26,0
+PROD00551,Himalaya Body Wash 50ml,Personal Care,Body Wash,Himalaya,294.01,366,708,0,71.99,19.67,0
+PROD00552,Himalaya Body Wash 100ml,Personal Care,Body Wash,Himalaya,354.69,569,708,0,214.31,37.66,0
+PROD00553,Himalaya Body Wash 200ml,Personal Care,Body Wash,Himalaya,336.66,463,374,0,126.34,27.29,0
+PROD00554,Himalaya Body Wash 250ml,Personal Care,Body Wash,Himalaya,271.56,401,474,0,129.44,32.28,0
+PROD00555,Himalaya Body Wash 500ml,Personal Care,Body Wash,Himalaya,317.19,379,613,0,61.81,16.31,0
+PROD00556,Care Plus Body Wash 50ml,Personal Care,Body Wash,Care Plus,148.4,226,435,0,77.6,34.34,0
+PROD00557,Care Plus Body Wash 100ml,Personal Care,Body Wash,Care Plus,116.43,188,416,0,71.57,38.07,0
+PROD00558,Care Plus Body Wash 200ml,Personal Care,Body Wash,Care Plus,435.2,549,634,0,113.8,20.73,0
+PROD00559,Care Plus Body Wash 250ml,Personal Care,Body Wash,Care Plus,52.05,68,681,0,15.95,23.46,0
+PROD00560,Care Plus Body Wash 500ml,Personal Care,Body Wash,Care Plus,122.89,164,443,0,41.11,25.07,0
+PROD00561,Dove Lotion 50ml,Personal Care,Lotion,Dove,126.46,196,719,0,69.54,35.48,0
+PROD00562,Dove Lotion 100ml,Personal Care,Lotion,Dove,155.28,199,387,0,43.72,21.97,0
+PROD00563,Dove Lotion 200ml,Personal Care,Lotion,Dove,310.98,450,486,0,139.02,30.89,0
+PROD00564,Dove Lotion 250ml,Personal Care,Lotion,Dove,364.28,484,594,0,119.72,24.74,0
+PROD00565,Dove Lotion 500ml,Personal Care,Lotion,Dove,197.31,269,523,0,71.69,26.65,0
+PROD00566,Nivea Lotion 50ml,Personal Care,Lotion,Nivea,421.26,510,464,0,88.74,17.4,0
+PROD00567,Nivea Lotion 100ml,Personal Care,Lotion,Nivea,312.45,406,657,0,93.55,23.04,0
+PROD00568,Nivea Lotion 200ml,Personal Care,Lotion,Nivea,344.12,481,509,0,136.88,28.46,0
+PROD00569,Nivea Lotion 250ml,Personal Care,Lotion,Nivea,305.53,421,579,0,115.47,27.43,0
+PROD00570,Nivea Lotion 500ml,Personal Care,Lotion,Nivea,156.82,195,674,0,38.18,19.58,0
+PROD00571,Himalaya Lotion 50ml,Personal Care,Lotion,Himalaya,139.92,171,391,0,31.08,18.18,0
+PROD00572,Himalaya Lotion 100ml,Personal Care,Lotion,Himalaya,427.27,522,648,0,94.73,18.15,0
+PROD00573,Himalaya Lotion 200ml,Personal Care,Lotion,Himalaya,105.01,135,629,0,29.99,22.21,0
+PROD00574,Himalaya Lotion 250ml,Personal Care,Lotion,Himalaya,105.39,157,447,0,51.61,32.87,0
+PROD00575,Himalaya Lotion 500ml,Personal Care,Lotion,Himalaya,220.11,309,627,0,88.89,28.77,0
+PROD00576,Care Plus Lotion 50ml,Personal Care,Lotion,Care Plus,145.4,180,411,0,34.6,19.22,0
+PROD00577,Care Plus Lotion 100ml,Personal Care,Lotion,Care Plus,206.67,257,543,0,50.33,19.58,0
+PROD00578,Care Plus Lotion 200ml,Personal Care,Lotion,Care Plus,40.11,57,567,0,16.89,29.63,0
+PROD00579,Care Plus Lotion 250ml,Personal Care,Lotion,Care Plus,377.26,544,562,0,166.74,30.65,0
+PROD00580,Care Plus Lotion 500ml,Personal Care,Lotion,Care Plus,78.39,113,379,0,34.61,30.63,0
+PROD00581,Dove Hand Wash 50ml,Personal Care,Hand Wash,Dove,296.44,356,730,0,59.56,16.73,0
+PROD00582,Dove Hand Wash 100ml,Personal Care,Hand Wash,Dove,297.6,373,435,0,75.4,20.21,0
+PROD00583,Dove Hand Wash 200ml,Personal Care,Hand Wash,Dove,46.35,69,606,0,22.65,32.83,0
+PROD00584,Dove Hand Wash 250ml,Personal Care,Hand Wash,Dove,135.83,172,605,0,36.17,21.03,0
+PROD00585,Dove Hand Wash 500ml,Personal Care,Hand Wash,Dove,368.63,489,405,0,120.37,24.62,0
+PROD00586,Nivea Hand Wash 50ml,Personal Care,Hand Wash,Nivea,32.54,49,441,0,16.46,33.59,0
+PROD00587,Nivea Hand Wash 100ml,Personal Care,Hand Wash,Nivea,493.52,591,676,0,97.48,16.49,0
+PROD00588,Nivea Hand Wash 200ml,Personal Care,Hand Wash,Nivea,402.31,570,512,0,167.69,29.42,0
+PROD00589,Nivea Hand Wash 250ml,Personal Care,Hand Wash,Nivea,184.35,273,389,0,88.65,32.47,0
+PROD00590,Nivea Hand Wash 500ml,Personal Care,Hand Wash,Nivea,193.16,274,683,0,80.84,29.5,0
+PROD00591,Himalaya Hand Wash 50ml,Personal Care,Hand Wash,Himalaya,306.62,498,620,0,191.38,38.43,0
+PROD00592,Himalaya Hand Wash 100ml,Personal Care,Hand Wash,Himalaya,349.17,578,628,0,228.83,39.59,0
+PROD00593,Himalaya Hand Wash 200ml,Personal Care,Hand Wash,Himalaya,215.96,277,514,0,61.04,22.04,0
+PROD00594,Himalaya Hand Wash 250ml,Personal Care,Hand Wash,Himalaya,281.58,469,545,0,187.42,39.96,0
+PROD00595,Himalaya Hand Wash 500ml,Personal Care,Hand Wash,Himalaya,204.98,276,460,0,71.02,25.73,0
+PROD00596,Care Plus Hand Wash 50ml,Personal Care,Hand Wash,Care Plus,85.51,117,549,0,31.49,26.91,0
+PROD00597,Care Plus Hand Wash 100ml,Personal Care,Hand Wash,Care Plus,83.0,99,643,0,16.0,16.16,0
+PROD00598,Care Plus Hand Wash 200ml,Personal Care,Hand Wash,Care Plus,437.34,549,624,0,111.66,20.34,0
+PROD00599,Care Plus Hand Wash 250ml,Personal Care,Hand Wash,Care Plus,361.23,597,605,0,235.77,39.49,0
+PROD00600,Care Plus Hand Wash 500ml,Personal Care,Hand Wash,Care Plus,56.16,74,556,0,17.84,24.11,0
+PROD00601,Clean Plus Floor Cleaner 100ml,Household,Floor Cleaner,Clean Plus,125.11,159,547,0,33.89,21.31,0
+PROD00602,Clean Plus Floor Cleaner 250ml,Household,Floor Cleaner,Clean Plus,267.11,433,488,0,165.89,38.31,0
+PROD00603,Clean Plus Floor Cleaner 500ml,Household,Floor Cleaner,Clean Plus,309.53,405,418,0,95.47,23.57,0
+PROD00604,Clean Plus Floor Cleaner 1L,Household,Floor Cleaner,Clean Plus,316.83,425,535,0,108.17,25.45,0
+PROD00605,Clean Plus Floor Cleaner 2L,Household,Floor Cleaner,Clean Plus,59.89,98,644,0,38.11,38.89,0
+PROD00606,Lizol Floor Cleaner 100ml,Household,Floor Cleaner,Lizol,163.09,203,454,0,39.91,19.66,0
+PROD00607,Lizol Floor Cleaner 250ml,Household,Floor Cleaner,Lizol,361.63,455,602,0,93.37,20.52,0
+PROD00608,Lizol Floor Cleaner 500ml,Household,Floor Cleaner,Lizol,277.78,386,458,0,108.22,28.04,0
+PROD00609,Lizol Floor Cleaner 1L,Household,Floor Cleaner,Lizol,282.0,445,599,0,163.0,36.63,0
+PROD00610,Lizol Floor Cleaner 2L,Household,Floor Cleaner,Lizol,32.32,48,387,0,15.68,32.67,0
+PROD00611,Vim Floor Cleaner 100ml,Household,Floor Cleaner,Vim,282.69,435,386,0,152.31,35.01,0
+PROD00612,Vim Floor Cleaner 250ml,Household,Floor Cleaner,Vim,159.17,191,628,0,31.83,16.66,0
+PROD00613,Vim Floor Cleaner 500ml,Household,Floor Cleaner,Vim,197.42,233,643,0,35.58,15.27,0
+PROD00614,Vim Floor Cleaner 1L,Household,Floor Cleaner,Vim,180.43,272,696,0,91.57,33.67,0
+PROD00615,Vim Floor Cleaner 2L,Household,Floor Cleaner,Vim,85.28,127,389,0,41.72,32.85,0
+PROD00616,Home Care Floor Cleaner 100ml,Household,Floor Cleaner,Home Care,361.34,473,504,0,111.66,23.61,0
+PROD00617,Home Care Floor Cleaner 250ml,Household,Floor Cleaner,Home Care,74.38,93,588,0,18.62,20.02,0
+PROD00618,Home Care Floor Cleaner 500ml,Household,Floor Cleaner,Home Care,339.5,485,590,0,145.5,30.0,0
+PROD00619,Home Care Floor Cleaner 1L,Household,Floor Cleaner,Home Care,409.49,488,538,0,78.51,16.09,0
+PROD00620,Home Care Floor Cleaner 2L,Household,Floor Cleaner,Home Care,90.51,125,619,0,34.49,27.59,0
+PROD00621,Clean Plus Dishwash 100ml,Household,Dishwash,Clean Plus,181.17,218,630,0,36.83,16.89,0
+PROD00622,Clean Plus Dishwash 250ml,Household,Dishwash,Clean Plus,132.85,166,582,0,33.15,19.97,0
+PROD00623,Clean Plus Dishwash 500ml,Household,Dishwash,Clean Plus,49.54,70,457,0,20.46,29.23,0
+PROD00624,Clean Plus Dishwash 1L,Household,Dishwash,Clean Plus,208.09,309,417,0,100.91,32.66,0
+PROD00625,Clean Plus Dishwash 2L,Household,Dishwash,Clean Plus,47.74,70,516,0,22.26,31.8,0
+PROD00626,Lizol Dishwash 100ml,Household,Dishwash,Lizol,132.34,186,583,0,53.66,28.85,0
+PROD00627,Lizol Dishwash 250ml,Household,Dishwash,Lizol,88.83,115,544,0,26.17,22.76,0
+PROD00628,Lizol Dishwash 500ml,Household,Dishwash,Lizol,157.53,258,545,0,100.47,38.94,0
+PROD00629,Lizol Dishwash 1L,Household,Dishwash,Lizol,292.24,344,505,0,51.76,15.05,0
+PROD00630,Lizol Dishwash 2L,Household,Dishwash,Lizol,301.67,357,394,0,55.33,15.5,0
+PROD00631,Vim Dishwash 100ml,Household,Dishwash,Vim,52.21,68,572,0,15.79,23.22,0
+PROD00632,Vim Dishwash 250ml,Household,Dishwash,Vim,157.31,216,712,0,58.69,27.17,0
+PROD00633,Vim Dishwash 500ml,Household,Dishwash,Vim,93.04,111,438,0,17.96,16.18,0
+PROD00634,Vim Dishwash 1L,Household,Dishwash,Vim,348.88,464,589,0,115.12,24.81,0
+PROD00635,Vim Dishwash 2L,Household,Dishwash,Vim,29.68,47,485,0,17.32,36.85,0
+PROD00636,Home Care Dishwash 100ml,Household,Dishwash,Home Care,325.83,428,550,0,102.17,23.87,0
+PROD00637,Home Care Dishwash 250ml,Household,Dishwash,Home Care,189.24,226,381,0,36.76,16.27,0
+PROD00638,Home Care Dishwash 500ml,Household,Dishwash,Home Care,216.4,339,595,0,122.6,36.17,0
+PROD00639,Home Care Dishwash 1L,Household,Dishwash,Home Care,151.77,219,404,0,67.23,30.7,0
+PROD00640,Home Care Dishwash 2L,Household,Dishwash,Home Care,204.92,323,552,0,118.08,36.56,0
+PROD00641,Clean Plus Liquid Detergent 100ml,Household,Liquid Detergent,Clean Plus,158.11,233,507,0,74.89,32.14,0
+PROD00642,Clean Plus Liquid Detergent 250ml,Household,Liquid Detergent,Clean Plus,131.9,157,378,0,25.1,15.99,0
+PROD00643,Clean Plus Liquid Detergent 500ml,Household,Liquid Detergent,Clean Plus,262.48,406,630,0,143.52,35.35,0
+PROD00644,Clean Plus Liquid Detergent 1L,Household,Liquid Detergent,Clean Plus,188.87,228,425,0,39.13,17.16,0
+PROD00645,Clean Plus Liquid Detergent 2L,Household,Liquid Detergent,Clean Plus,130.17,164,725,0,33.83,20.63,0
+PROD00646,Lizol Liquid Detergent 100ml,Household,Liquid Detergent,Lizol,168.64,258,678,0,89.36,34.64,0
+PROD00647,Lizol Liquid Detergent 250ml,Household,Liquid Detergent,Lizol,136.14,176,616,0,39.86,22.65,0
+PROD00648,Lizol Liquid Detergent 500ml,Household,Liquid Detergent,Lizol,83.25,132,402,0,48.75,36.93,0
+PROD00649,Lizol Liquid Detergent 1L,Household,Liquid Detergent,Lizol,167.87,261,730,0,93.13,35.68,0
+PROD00650,Lizol Liquid Detergent 2L,Household,Liquid Detergent,Lizol,218.27,257,714,0,38.73,15.07,0
+PROD00651,Vim Liquid Detergent 100ml,Household,Liquid Detergent,Vim,391.15,462,706,0,70.85,15.34,0
+PROD00652,Vim Liquid Detergent 250ml,Household,Liquid Detergent,Vim,160.92,207,646,0,46.08,22.26,0
+PROD00653,Vim Liquid Detergent 500ml,Household,Liquid Detergent,Vim,206.49,307,518,0,100.51,32.74,0
+PROD00654,Vim Liquid Detergent 1L,Household,Liquid Detergent,Vim,297.31,465,728,0,167.69,36.06,0
+PROD00655,Vim Liquid Detergent 2L,Household,Liquid Detergent,Vim,294.66,388,550,0,93.34,24.06,0
+PROD00656,Home Care Liquid Detergent 100ml,Household,Liquid Detergent,Home Care,190.26,290,467,0,99.74,34.39,0
+PROD00657,Home Care Liquid Detergent 250ml,Household,Liquid Detergent,Home Care,276.1,435,617,0,158.9,36.53,0
+PROD00658,Home Care Liquid Detergent 500ml,Household,Liquid Detergent,Home Care,29.68,43,658,0,13.32,30.98,0
+PROD00659,Home Care Liquid Detergent 1L,Household,Liquid Detergent,Home Care,156.27,218,647,0,61.73,28.32,0
+PROD00660,Home Care Liquid Detergent 2L,Household,Liquid Detergent,Home Care,72.29,96,409,0,23.71,24.7,0
+PROD00661,Clean Plus Glass Cleaner 100ml,Household,Glass Cleaner,Clean Plus,42.67,63,610,0,20.33,32.27,0
+PROD00662,Clean Plus Glass Cleaner 250ml,Household,Glass Cleaner,Clean Plus,210.11,299,574,0,88.89,29.73,0
+PROD00663,Clean Plus Glass Cleaner 500ml,Household,Glass Cleaner,Clean Plus,335.42,451,429,0,115.58,25.63,0
+PROD00664,Clean Plus Glass Cleaner 1L,Household,Glass Cleaner,Clean Plus,146.03,192,595,0,45.97,23.94,0
+PROD00665,Clean Plus Glass Cleaner 2L,Household,Glass Cleaner,Clean Plus,206.37,268,541,0,61.63,23.0,0
+PROD00666,Lizol Glass Cleaner 100ml,Household,Glass Cleaner,Lizol,77.85,95,647,0,17.15,18.05,0
+PROD00667,Lizol Glass Cleaner 250ml,Household,Glass Cleaner,Lizol,266.66,357,431,0,90.34,25.31,0
+PROD00668,Lizol Glass Cleaner 500ml,Household,Glass Cleaner,Lizol,182.15,251,393,0,68.85,27.43,0
+PROD00669,Lizol Glass Cleaner 1L,Household,Glass Cleaner,Lizol,287.12,455,443,0,167.88,36.9,0
+PROD00670,Lizol Glass Cleaner 2L,Household,Glass Cleaner,Lizol,118.62,185,530,0,66.38,35.88,0
+PROD00671,Vim Glass Cleaner 100ml,Household,Glass Cleaner,Vim,257.95,393,630,0,135.05,34.36,0
+PROD00672,Vim Glass Cleaner 250ml,Household,Glass Cleaner,Vim,327.45,488,405,0,160.55,32.9,0
+PROD00673,Vim Glass Cleaner 500ml,Household,Glass Cleaner,Vim,102.55,158,647,0,55.45,35.09,0
+PROD00674,Vim Glass Cleaner 1L,Household,Glass Cleaner,Vim,107.32,170,520,0,62.68,36.87,0
+PROD00675,Vim Glass Cleaner 2L,Household,Glass Cleaner,Vim,252.28,344,622,0,91.72,26.66,0
+PROD00676,Home Care Glass Cleaner 100ml,Household,Glass Cleaner,Home Care,229.89,358,662,0,128.11,35.78,0
+PROD00677,Home Care Glass Cleaner 250ml,Household,Glass Cleaner,Home Care,69.42,108,684,0,38.58,35.72,0
+PROD00678,Home Care Glass Cleaner 500ml,Household,Glass Cleaner,Home Care,328.55,398,537,0,69.45,17.45,0
+PROD00679,Home Care Glass Cleaner 1L,Household,Glass Cleaner,Home Care,383.08,461,386,0,77.92,16.9,0
+PROD00680,Home Care Glass Cleaner 2L,Household,Glass Cleaner,Home Care,368.81,452,406,0,83.19,18.4,0
+PROD00681,Clean Plus Toilet Cleaner 100ml,Household,Toilet Cleaner,Clean Plus,44.37,53,660,0,8.63,16.28,0
+PROD00682,Clean Plus Toilet Cleaner 250ml,Household,Toilet Cleaner,Clean Plus,125.86,165,657,0,39.14,23.72,0
+PROD00683,Clean Plus Toilet Cleaner 500ml,Household,Toilet Cleaner,Clean Plus,183.35,243,380,0,59.65,24.55,0
+PROD00684,Clean Plus Toilet Cleaner 1L,Household,Toilet Cleaner,Clean Plus,233.52,284,644,0,50.48,17.77,0
+PROD00685,Clean Plus Toilet Cleaner 2L,Household,Toilet Cleaner,Clean Plus,135.36,178,519,0,42.64,23.96,0
+PROD00686,Lizol Toilet Cleaner 100ml,Household,Toilet Cleaner,Lizol,183.16,277,715,0,93.84,33.88,0
+PROD00687,Lizol Toilet Cleaner 250ml,Household,Toilet Cleaner,Lizol,159.82,237,402,0,77.18,32.57,0
+PROD00688,Lizol Toilet Cleaner 500ml,Household,Toilet Cleaner,Lizol,234.92,382,590,0,147.08,38.5,0
+PROD00689,Lizol Toilet Cleaner 1L,Household,Toilet Cleaner,Lizol,174.5,242,469,0,67.5,27.89,0
+PROD00690,Lizol Toilet Cleaner 2L,Household,Toilet Cleaner,Lizol,153.34,204,525,0,50.66,24.83,0
+PROD00691,Vim Toilet Cleaner 100ml,Household,Toilet Cleaner,Vim,367.19,471,541,0,103.81,22.04,0
+PROD00692,Vim Toilet Cleaner 250ml,Household,Toilet Cleaner,Vim,148.05,234,554,0,85.95,36.73,0
+PROD00693,Vim Toilet Cleaner 500ml,Household,Toilet Cleaner,Vim,216.94,293,528,0,76.06,25.96,0
+PROD00694,Vim Toilet Cleaner 1L,Household,Toilet Cleaner,Vim,109.64,153,501,0,43.36,28.34,0
+PROD00695,Vim Toilet Cleaner 2L,Household,Toilet Cleaner,Vim,172.11,260,414,0,87.89,33.8,0
+PROD00696,Home Care Toilet Cleaner 100ml,Household,Toilet Cleaner,Home Care,36.99,55,561,0,18.01,32.75,0
+PROD00697,Home Care Toilet Cleaner 250ml,Household,Toilet Cleaner,Home Care,355.81,472,492,0,116.19,24.62,0
+PROD00698,Home Care Toilet Cleaner 500ml,Household,Toilet Cleaner,Home Care,390.5,473,532,0,82.5,17.44,0
+PROD00699,Home Care Toilet Cleaner 1L,Household,Toilet Cleaner,Home Care,253.59,325,462,0,71.41,21.97,0
+PROD00700,Home Care Toilet Cleaner 2L,Household,Toilet Cleaner,Home Care,268.73,420,628,0,151.27,36.02,0
+PROD00701,McCain Frozen Peas 100g,Frozen Food,Frozen Peas,McCain,209.44,289,247,0,79.56,27.53,1
+PROD00702,McCain Frozen Peas 200g,Frozen Food,Frozen Peas,McCain,184.16,304,291,0,119.84,39.42,1
+PROD00703,McCain Frozen Peas 250g,Frozen Food,Frozen Peas,McCain,220.01,308,213,0,87.99,28.57,1
+PROD00704,McCain Frozen Peas 500g,Frozen Food,Frozen Peas,McCain,119.33,160,114,0,40.67,25.42,1
+PROD00705,McCain Frozen Peas 1kg,Frozen Food,Frozen Peas,McCain,50.28,75,330,0,24.72,32.96,1
+PROD00706,Safal Frozen Peas 100g,Frozen Food,Frozen Peas,Safal,143.9,196,145,0,52.1,26.58,1
+PROD00707,Safal Frozen Peas 200g,Frozen Food,Frozen Peas,Safal,171.04,270,225,0,98.96,36.65,1
+PROD00708,Safal Frozen Peas 250g,Frozen Food,Frozen Peas,Safal,291.79,422,296,0,130.21,30.86,1
+PROD00709,Safal Frozen Peas 500g,Frozen Food,Frozen Peas,Safal,144.88,237,116,0,92.12,38.87,1
+PROD00710,Safal Frozen Peas 1kg,Frozen Food,Frozen Peas,Safal,252.49,341,275,0,88.51,25.96,1
+PROD00711,Frozen Fresh Frozen Peas 100g,Frozen Food,Frozen Peas,Frozen Fresh,223.83,333,287,0,109.17,32.78,1
+PROD00712,Frozen Fresh Frozen Peas 200g,Frozen Food,Frozen Peas,Frozen Fresh,219.48,308,233,0,88.52,28.74,1
+PROD00713,Frozen Fresh Frozen Peas 250g,Frozen Food,Frozen Peas,Frozen Fresh,399.91,472,150,0,72.09,15.27,1
+PROD00714,Frozen Fresh Frozen Peas 500g,Frozen Food,Frozen Peas,Frozen Fresh,97.03,115,291,0,17.97,15.63,1
+PROD00715,Frozen Fresh Frozen Peas 1kg,Frozen Food,Frozen Peas,Frozen Fresh,192.49,241,263,0,48.51,20.13,1
+PROD00716,Quick Bites Frozen Peas 100g,Frozen Food,Frozen Peas,Quick Bites,279.64,335,163,0,55.36,16.53,1
+PROD00717,Quick Bites Frozen Peas 200g,Frozen Food,Frozen Peas,Quick Bites,113.34,151,295,0,37.66,24.94,1
+PROD00718,Quick Bites Frozen Peas 250g,Frozen Food,Frozen Peas,Quick Bites,186.68,306,109,0,119.32,38.99,1
+PROD00719,Quick Bites Frozen Peas 500g,Frozen Food,Frozen Peas,Quick Bites,93.41,120,332,0,26.59,22.16,1
+PROD00720,Quick Bites Frozen Peas 1kg,Frozen Food,Frozen Peas,Quick Bites,224.99,315,353,0,90.01,28.57,1
+PROD00721,McCain French Fries 100g,Frozen Food,French Fries,McCain,82.52,121,253,0,38.48,31.8,1
+PROD00722,McCain French Fries 200g,Frozen Food,French Fries,McCain,92.87,133,243,0,40.13,30.17,1
+PROD00723,McCain French Fries 250g,Frozen Food,French Fries,McCain,241.48,353,350,0,111.52,31.59,1
+PROD00724,McCain French Fries 500g,Frozen Food,French Fries,McCain,232.63,322,243,0,89.37,27.75,1
+PROD00725,McCain French Fries 1kg,Frozen Food,French Fries,McCain,235.55,293,278,0,57.45,19.61,1
+PROD00726,Safal French Fries 100g,Frozen Food,French Fries,Safal,168.29,219,303,0,50.71,23.16,1
+PROD00727,Safal French Fries 200g,Frozen Food,French Fries,Safal,235.57,348,103,0,112.43,32.31,1
+PROD00728,Safal French Fries 250g,Frozen Food,French Fries,Safal,255.12,355,206,0,99.88,28.14,1
+PROD00729,Safal French Fries 500g,Frozen Food,French Fries,Safal,256.78,419,335,0,162.22,38.72,1
+PROD00730,Safal French Fries 1kg,Frozen Food,French Fries,Safal,100.15,137,284,0,36.85,26.9,1
+PROD00731,Frozen Fresh French Fries 100g,Frozen Food,French Fries,Frozen Fresh,100.68,125,214,0,24.32,19.46,1
+PROD00732,Frozen Fresh French Fries 200g,Frozen Food,French Fries,Frozen Fresh,49.05,66,146,0,16.95,25.68,1
+PROD00733,Frozen Fresh French Fries 250g,Frozen Food,French Fries,Frozen Fresh,88.9,147,250,0,58.1,39.52,1
+PROD00734,Frozen Fresh French Fries 500g,Frozen Food,French Fries,Frozen Fresh,168.39,264,194,0,95.61,36.22,1
+PROD00735,Frozen Fresh French Fries 1kg,Frozen Food,French Fries,Frozen Fresh,188.62,260,331,0,71.38,27.45,1
+PROD00736,Quick Bites French Fries 100g,Frozen Food,French Fries,Quick Bites,402.8,496,121,0,93.2,18.79,1
+PROD00737,Quick Bites French Fries 200g,Frozen Food,French Fries,Quick Bites,260.79,411,196,0,150.21,36.55,1
+PROD00738,Quick Bites French Fries 250g,Frozen Food,French Fries,Quick Bites,229.59,337,334,0,107.41,31.87,1
+PROD00739,Quick Bites French Fries 500g,Frozen Food,French Fries,Quick Bites,221.45,319,178,0,97.55,30.58,1
+PROD00740,Quick Bites French Fries 1kg,Frozen Food,French Fries,Quick Bites,235.99,285,265,0,49.01,17.2,1
+PROD00741,McCain Frozen Corn 100g,Frozen Food,Frozen Corn,McCain,226.54,329,225,0,102.46,31.14,1
+PROD00742,McCain Frozen Corn 200g,Frozen Food,Frozen Corn,McCain,261.02,362,216,0,100.98,27.9,1
+PROD00743,McCain Frozen Corn 250g,Frozen Food,Frozen Corn,McCain,141.99,192,205,0,50.01,26.05,1
+PROD00744,McCain Frozen Corn 500g,Frozen Food,Frozen Corn,McCain,160.14,202,196,0,41.86,20.72,1
+PROD00745,McCain Frozen Corn 1kg,Frozen Food,Frozen Corn,McCain,312.83,403,252,0,90.17,22.37,1
+PROD00746,Safal Frozen Corn 100g,Frozen Food,Frozen Corn,Safal,202.72,295,230,0,92.28,31.28,1
+PROD00747,Safal Frozen Corn 200g,Frozen Food,Frozen Corn,Safal,124.2,197,284,0,72.8,36.95,1
+PROD00748,Safal Frozen Corn 250g,Frozen Food,Frozen Corn,Safal,202.76,252,164,0,49.24,19.54,1
+PROD00749,Safal Frozen Corn 500g,Frozen Food,Frozen Corn,Safal,120.88,198,130,0,77.12,38.95,1
+PROD00750,Safal Frozen Corn 1kg,Frozen Food,Frozen Corn,Safal,188.64,227,221,0,38.36,16.9,1
+PROD00751,Frozen Fresh Frozen Corn 100g,Frozen Food,Frozen Corn,Frozen Fresh,310.94,432,193,0,121.06,28.02,1
+PROD00752,Frozen Fresh Frozen Corn 200g,Frozen Food,Frozen Corn,Frozen Fresh,347.49,473,229,0,125.51,26.53,1
+PROD00753,Frozen Fresh Frozen Corn 250g,Frozen Food,Frozen Corn,Frozen Fresh,75.28,120,212,0,44.72,37.27,1
+PROD00754,Frozen Fresh Frozen Corn 500g,Frozen Food,Frozen Corn,Frozen Fresh,106.61,174,361,0,67.39,38.73,1
+PROD00755,Frozen Fresh Frozen Corn 1kg,Frozen Food,Frozen Corn,Frozen Fresh,125.32,165,116,0,39.68,24.05,1
+PROD00756,Quick Bites Frozen Corn 100g,Frozen Food,Frozen Corn,Quick Bites,71.04,101,331,0,29.96,29.66,1
+PROD00757,Quick Bites Frozen Corn 200g,Frozen Food,Frozen Corn,Quick Bites,77.8,101,160,0,23.2,22.97,1
+PROD00758,Quick Bites Frozen Corn 250g,Frozen Food,Frozen Corn,Quick Bites,43.74,52,170,0,8.26,15.88,1
+PROD00759,Quick Bites Frozen Corn 500g,Frozen Food,Frozen Corn,Quick Bites,196.91,258,333,0,61.09,23.68,1
+PROD00760,Quick Bites Frozen Corn 1kg,Frozen Food,Frozen Corn,Quick Bites,224.21,294,237,0,69.79,23.74,1
+PROD00761,McCain Veg Nuggets 100g,Frozen Food,Veg Nuggets,McCain,143.67,214,120,0,70.33,32.86,1
+PROD00762,McCain Veg Nuggets 200g,Frozen Food,Veg Nuggets,McCain,275.71,443,208,0,167.29,37.76,1
+PROD00763,McCain Veg Nuggets 250g,Frozen Food,Veg Nuggets,McCain,253.45,323,109,0,69.55,21.53,1
+PROD00764,McCain Veg Nuggets 500g,Frozen Food,Veg Nuggets,McCain,97.92,139,180,0,41.08,29.55,1
+PROD00765,McCain Veg Nuggets 1kg,Frozen Food,Veg Nuggets,McCain,57.75,68,293,0,10.25,15.07,1
+PROD00766,Safal Veg Nuggets 100g,Frozen Food,Veg Nuggets,Safal,327.9,453,238,0,125.1,27.62,1
+PROD00767,Safal Veg Nuggets 200g,Frozen Food,Veg Nuggets,Safal,303.46,498,242,0,194.54,39.06,1
+PROD00768,Safal Veg Nuggets 250g,Frozen Food,Veg Nuggets,Safal,255.24,340,261,0,84.76,24.93,1
+PROD00769,Safal Veg Nuggets 500g,Frozen Food,Veg Nuggets,Safal,139.15,195,358,0,55.85,28.64,1
+PROD00770,Safal Veg Nuggets 1kg,Frozen Food,Veg Nuggets,Safal,248.34,302,158,0,53.66,17.77,1
+PROD00771,Frozen Fresh Veg Nuggets 100g,Frozen Food,Veg Nuggets,Frozen Fresh,352.14,485,229,0,132.86,27.39,1
+PROD00772,Frozen Fresh Veg Nuggets 200g,Frozen Food,Veg Nuggets,Frozen Fresh,118.73,148,259,0,29.27,19.78,1
+PROD00773,Frozen Fresh Veg Nuggets 250g,Frozen Food,Veg Nuggets,Frozen Fresh,104.11,133,221,0,28.89,21.72,1
+PROD00774,Frozen Fresh Veg Nuggets 500g,Frozen Food,Veg Nuggets,Frozen Fresh,269.61,417,262,0,147.39,35.35,1
+PROD00775,Frozen Fresh Veg Nuggets 1kg,Frozen Food,Veg Nuggets,Frozen Fresh,305.89,454,188,0,148.11,32.62,1
+PROD00776,Quick Bites Veg Nuggets 100g,Frozen Food,Veg Nuggets,Quick Bites,104.63,139,297,0,34.37,24.73,1
+PROD00777,Quick Bites Veg Nuggets 200g,Frozen Food,Veg Nuggets,Quick Bites,334.38,473,257,0,138.62,29.31,1
+PROD00778,Quick Bites Veg Nuggets 250g,Frozen Food,Veg Nuggets,Quick Bites,65.82,94,138,0,28.18,29.98,1
+PROD00779,Quick Bites Veg Nuggets 500g,Frozen Food,Veg Nuggets,Quick Bites,121.74,144,334,0,22.26,15.46,1
+PROD00780,Quick Bites Veg Nuggets 1kg,Frozen Food,Veg Nuggets,Quick Bites,179.3,215,93,0,35.7,16.6,1
+PROD00781,McCain Veg Momos 100g,Frozen Food,Veg Momos,McCain,127.35,183,318,0,55.65,30.41,1
+PROD00782,McCain Veg Momos 200g,Frozen Food,Veg Momos,McCain,290.04,435,258,0,144.96,33.32,1
+PROD00783,McCain Veg Momos 250g,Frozen Food,Veg Momos,McCain,152.11,204,95,0,51.89,25.44,1
+PROD00784,McCain Veg Momos 500g,Frozen Food,Veg Momos,McCain,139.71,183,210,0,43.29,23.66,1
+PROD00785,McCain Veg Momos 1kg,Frozen Food,Veg Momos,McCain,62.12,81,328,0,18.88,23.31,1
+PROD00786,Safal Veg Momos 100g,Frozen Food,Veg Momos,Safal,132.47,207,347,0,74.53,36.0,1
+PROD00787,Safal Veg Momos 200g,Frozen Food,Veg Momos,Safal,324.91,410,150,0,85.09,20.75,1
+PROD00788,Safal Veg Momos 250g,Frozen Food,Veg Momos,Safal,312.55,377,241,0,64.45,17.1,1
+PROD00789,Safal Veg Momos 500g,Frozen Food,Veg Momos,Safal,179.37,238,202,0,58.63,24.63,1
+PROD00790,Safal Veg Momos 1kg,Frozen Food,Veg Momos,Safal,84.91,118,322,0,33.09,28.04,1
+PROD00791,Frozen Fresh Veg Momos 100g,Frozen Food,Veg Momos,Frozen Fresh,365.99,432,281,0,66.01,15.28,1
+PROD00792,Frozen Fresh Veg Momos 200g,Frozen Food,Veg Momos,Frozen Fresh,203.18,262,331,0,58.82,22.45,1
+PROD00793,Frozen Fresh Veg Momos 250g,Frozen Food,Veg Momos,Frozen Fresh,320.92,437,201,0,116.08,26.56,1
+PROD00794,Frozen Fresh Veg Momos 500g,Frozen Food,Veg Momos,Frozen Fresh,291.22,440,131,0,148.78,33.81,1
+PROD00795,Frozen Fresh Veg Momos 1kg,Frozen Food,Veg Momos,Frozen Fresh,227.03,319,275,0,91.97,28.83,1
+PROD00796,Quick Bites Veg Momos 100g,Frozen Food,Veg Momos,Quick Bites,73.81,89,147,0,15.19,17.07,1
+PROD00797,Quick Bites Veg Momos 200g,Frozen Food,Veg Momos,Quick Bites,65.38,81,348,0,15.62,19.28,1
+PROD00798,Quick Bites Veg Momos 250g,Frozen Food,Veg Momos,Quick Bites,113.71,153,166,0,39.29,25.68,1
+PROD00799,Quick Bites Veg Momos 500g,Frozen Food,Veg Momos,Quick Bites,91.39,134,356,0,42.61,31.8,1
+PROD00800,Quick Bites Veg Momos 1kg,Frozen Food,Veg Momos,Quick Bites,173.62,276,195,0,102.38,37.09,1
+PROD00801,boAt Charger Basic,Electronics,Charger,boAt,1169.39,1568,0,0,398.61,25.42,0
+PROD00802,boAt Charger Standard,Electronics,Charger,boAt,1411.53,1940,0,0,528.47,27.24,0
+PROD00803,boAt Charger Plus,Electronics,Charger,boAt,650.71,1028,0,0,377.29,36.7,0
+PROD00804,boAt Charger Pro,Electronics,Charger,boAt,766.91,1035,0,0,268.09,25.9,0
+PROD00805,boAt Charger Premium,Electronics,Charger,boAt,1184.15,1477,0,0,292.85,19.83,0
+PROD00806,Portronics Charger Basic,Electronics,Charger,Portronics,603.89,910,0,0,306.11,33.64,0
+PROD00807,Portronics Charger Standard,Electronics,Charger,Portronics,1064.83,1627,0,0,562.17,34.55,0
+PROD00808,Portronics Charger Plus,Electronics,Charger,Portronics,135.54,192,0,0,56.46,29.41,0
+PROD00809,Portronics Charger Pro,Electronics,Charger,Portronics,1025.03,1208,0,0,182.97,15.15,0
+PROD00810,Portronics Charger Premium,Electronics,Charger,Portronics,648.06,1066,0,0,417.94,39.21,0
+PROD00811,Zebronics Charger Basic,Electronics,Charger,Zebronics,370.77,468,0,0,97.23,20.78,0
+PROD00812,Zebronics Charger Standard,Electronics,Charger,Zebronics,734.55,866,0,0,131.45,15.18,0
+PROD00813,Zebronics Charger Plus,Electronics,Charger,Zebronics,832.12,1018,0,0,185.88,18.26,0
+PROD00814,Zebronics Charger Pro,Electronics,Charger,Zebronics,538.83,869,0,0,330.17,37.99,0
+PROD00815,Zebronics Charger Premium,Electronics,Charger,Zebronics,1172.07,1438,0,0,265.93,18.49,0
+PROD00816,Tech Plus Charger Basic,Electronics,Charger,Tech Plus,394.42,465,0,0,70.58,15.18,0
+PROD00817,Tech Plus Charger Standard,Electronics,Charger,Tech Plus,747.46,1183,0,0,435.54,36.82,0
+PROD00818,Tech Plus Charger Plus,Electronics,Charger,Tech Plus,1086.97,1809,0,0,722.03,39.91,0
+PROD00819,Tech Plus Charger Pro,Electronics,Charger,Tech Plus,508.9,711,0,0,202.1,28.42,0
+PROD00820,Tech Plus Charger Premium,Electronics,Charger,Tech Plus,826.14,1189,0,0,362.86,30.52,0
+PROD00821,boAt USB Cable Basic,Electronics,USB Cable,boAt,433.38,606,0,0,172.62,28.49,0
+PROD00822,boAt USB Cable Standard,Electronics,USB Cable,boAt,429.69,664,0,0,234.31,35.29,0
+PROD00823,boAt USB Cable Plus,Electronics,USB Cable,boAt,132.39,165,0,0,32.61,19.76,0
+PROD00824,boAt USB Cable Pro,Electronics,USB Cable,boAt,1075.67,1359,0,0,283.33,20.85,0
+PROD00825,boAt USB Cable Premium,Electronics,USB Cable,boAt,385.7,592,0,0,206.3,34.85,0
+PROD00826,Portronics USB Cable Basic,Electronics,USB Cable,Portronics,800.65,1316,0,0,515.35,39.16,0
+PROD00827,Portronics USB Cable Standard,Electronics,USB Cable,Portronics,471.87,601,0,0,129.13,21.49,0
+PROD00828,Portronics USB Cable Plus,Electronics,USB Cable,Portronics,657.27,998,0,0,340.73,34.14,0
+PROD00829,Portronics USB Cable Pro,Electronics,USB Cable,Portronics,1341.39,1644,0,0,302.61,18.41,0
+PROD00830,Portronics USB Cable Premium,Electronics,USB Cable,Portronics,280.23,386,0,0,105.77,27.4,0
+PROD00831,Zebronics USB Cable Basic,Electronics,USB Cable,Zebronics,465.49,579,0,0,113.51,19.6,0
+PROD00832,Zebronics USB Cable Standard,Electronics,USB Cable,Zebronics,960.83,1282,0,0,321.17,25.05,0
+PROD00833,Zebronics USB Cable Plus,Electronics,USB Cable,Zebronics,395.13,585,0,0,189.87,32.46,0
+PROD00834,Zebronics USB Cable Pro,Electronics,USB Cable,Zebronics,1060.41,1452,0,0,391.59,26.97,0
+PROD00835,Zebronics USB Cable Premium,Electronics,USB Cable,Zebronics,478.18,715,0,0,236.82,33.12,0
+PROD00836,Tech Plus USB Cable Basic,Electronics,USB Cable,Tech Plus,1063.71,1382,0,0,318.29,23.03,0
+PROD00837,Tech Plus USB Cable Standard,Electronics,USB Cable,Tech Plus,165.24,196,0,0,30.76,15.69,0
+PROD00838,Tech Plus USB Cable Plus,Electronics,USB Cable,Tech Plus,1249.48,1709,0,0,459.52,26.89,0
+PROD00839,Tech Plus USB Cable Pro,Electronics,USB Cable,Tech Plus,596.52,936,0,0,339.48,36.27,0
+PROD00840,Tech Plus USB Cable Premium,Electronics,USB Cable,Tech Plus,375.38,476,0,0,100.62,21.14,0
+PROD00841,boAt Earphones Basic,Electronics,Earphones,boAt,481.71,593,0,0,111.29,18.77,0
+PROD00842,boAt Earphones Standard,Electronics,Earphones,boAt,1441.92,1856,0,0,414.08,22.31,0
+PROD00843,boAt Earphones Plus,Electronics,Earphones,boAt,1212.22,1973,0,0,760.78,38.56,0
+PROD00844,boAt Earphones Pro,Electronics,Earphones,boAt,704.57,953,0,0,248.43,26.07,0
+PROD00845,boAt Earphones Premium,Electronics,Earphones,boAt,591.34,895,0,0,303.66,33.93,0
+PROD00846,Portronics Earphones Basic,Electronics,Earphones,Portronics,591.06,776,0,0,184.94,23.83,0
+PROD00847,Portronics Earphones Standard,Electronics,Earphones,Portronics,1270.54,1834,0,0,563.46,30.72,0
+PROD00848,Portronics Earphones Plus,Electronics,Earphones,Portronics,136.76,205,0,0,68.24,33.29,0
+PROD00849,Portronics Earphones Pro,Electronics,Earphones,Portronics,1167.77,1889,0,0,721.23,38.18,0
+PROD00850,Portronics Earphones Premium,Electronics,Earphones,Portronics,705.05,1081,0,0,375.95,34.78,0
+PROD00851,Zebronics Earphones Basic,Electronics,Earphones,Zebronics,604.26,720,0,0,115.74,16.08,0
+PROD00852,Zebronics Earphones Standard,Electronics,Earphones,Zebronics,444.68,533,0,0,88.32,16.57,0
+PROD00853,Zebronics Earphones Plus,Electronics,Earphones,Zebronics,1384.48,1629,0,0,244.52,15.01,0
+PROD00854,Zebronics Earphones Pro,Electronics,Earphones,Zebronics,1302.8,1972,0,0,669.2,33.94,0
+PROD00855,Zebronics Earphones Premium,Electronics,Earphones,Zebronics,755.85,912,0,0,156.15,17.12,0
+PROD00856,Tech Plus Earphones Basic,Electronics,Earphones,Tech Plus,1132.25,1688,0,0,555.75,32.92,0
+PROD00857,Tech Plus Earphones Standard,Electronics,Earphones,Tech Plus,908.52,1192,0,0,283.48,23.78,0
+PROD00858,Tech Plus Earphones Plus,Electronics,Earphones,Tech Plus,438.09,635,0,0,196.91,31.01,0
+PROD00859,Tech Plus Earphones Pro,Electronics,Earphones,Tech Plus,658.38,1054,0,0,395.62,37.54,0
+PROD00860,Tech Plus Earphones Premium,Electronics,Earphones,Tech Plus,1343.68,1659,0,0,315.32,19.01,0
+PROD00861,boAt Power Bank Basic,Electronics,Power Bank,boAt,582.6,859,0,0,276.4,32.18,0
+PROD00862,boAt Power Bank Standard,Electronics,Power Bank,boAt,1021.66,1252,0,0,230.34,18.4,0
+PROD00863,boAt Power Bank Plus,Electronics,Power Bank,boAt,88.47,133,0,0,44.53,33.48,0
+PROD00864,boAt Power Bank Pro,Electronics,Power Bank,boAt,449.22,704,0,0,254.78,36.19,0
+PROD00865,boAt Power Bank Premium,Electronics,Power Bank,boAt,396.82,571,0,0,174.18,30.5,0
+PROD00866,Portronics Power Bank Basic,Electronics,Power Bank,Portronics,827.66,1122,0,0,294.34,26.23,0
+PROD00867,Portronics Power Bank Standard,Electronics,Power Bank,Portronics,495.86,627,0,0,131.14,20.92,0
+PROD00868,Portronics Power Bank Plus,Electronics,Power Bank,Portronics,1202.23,1581,0,0,378.77,23.96,0
+PROD00869,Portronics Power Bank Pro,Electronics,Power Bank,Portronics,669.67,1043,0,0,373.33,35.79,0
+PROD00870,Portronics Power Bank Premium,Electronics,Power Bank,Portronics,283.21,446,0,0,162.79,36.5,0
+PROD00871,Zebronics Power Bank Basic,Electronics,Power Bank,Zebronics,394.71,476,0,0,81.29,17.08,0
+PROD00872,Zebronics Power Bank Standard,Electronics,Power Bank,Zebronics,713.72,1173,0,0,459.28,39.15,0
+PROD00873,Zebronics Power Bank Plus,Electronics,Power Bank,Zebronics,1361.52,1775,0,0,413.48,23.29,0
+PROD00874,Zebronics Power Bank Pro,Electronics,Power Bank,Zebronics,598.85,944,0,0,345.15,36.56,0
+PROD00875,Zebronics Power Bank Premium,Electronics,Power Bank,Zebronics,185.65,239,0,0,53.35,22.32,0
+PROD00876,Tech Plus Power Bank Basic,Electronics,Power Bank,Tech Plus,397.36,547,0,0,149.64,27.36,0
+PROD00877,Tech Plus Power Bank Standard,Electronics,Power Bank,Tech Plus,168.24,223,0,0,54.76,24.56,0
+PROD00878,Tech Plus Power Bank Plus,Electronics,Power Bank,Tech Plus,1046.85,1450,0,0,403.15,27.8,0
+PROD00879,Tech Plus Power Bank Pro,Electronics,Power Bank,Tech Plus,877.38,1189,0,0,311.62,26.21,0
+PROD00880,Tech Plus Power Bank Premium,Electronics,Power Bank,Tech Plus,98.14,134,0,0,35.86,26.76,0
+PROD00881,boAt Adapter Basic,Electronics,Adapter,boAt,1010.71,1197,0,0,186.29,15.56,0
+PROD00882,boAt Adapter Standard,Electronics,Adapter,boAt,906.11,1128,0,0,221.89,19.67,0
+PROD00883,boAt Adapter Plus,Electronics,Adapter,boAt,1461.96,1751,0,0,289.04,16.51,0
+PROD00884,boAt Adapter Pro,Electronics,Adapter,boAt,264.61,319,0,0,54.39,17.05,0
+PROD00885,boAt Adapter Premium,Electronics,Adapter,boAt,384.25,593,0,0,208.75,35.2,0
+PROD00886,Portronics Adapter Basic,Electronics,Adapter,Portronics,1218.15,1769,0,0,550.85,31.14,0
+PROD00887,Portronics Adapter Standard,Electronics,Adapter,Portronics,180.94,261,0,0,80.06,30.67,0
+PROD00888,Portronics Adapter Plus,Electronics,Adapter,Portronics,770.9,1040,0,0,269.1,25.88,0
+PROD00889,Portronics Adapter Pro,Electronics,Adapter,Portronics,550.5,714,0,0,163.5,22.9,0
+PROD00890,Portronics Adapter Premium,Electronics,Adapter,Portronics,1219.31,1438,0,0,218.69,15.21,0
+PROD00891,Zebronics Adapter Basic,Electronics,Adapter,Zebronics,204.08,291,0,0,86.92,29.87,0
+PROD00892,Zebronics Adapter Standard,Electronics,Adapter,Zebronics,885.09,1231,0,0,345.91,28.1,0
+PROD00893,Zebronics Adapter Plus,Electronics,Adapter,Zebronics,989.34,1539,0,0,549.66,35.72,0
+PROD00894,Zebronics Adapter Pro,Electronics,Adapter,Zebronics,1297.22,1831,0,0,533.78,29.15,0
+PROD00895,Zebronics Adapter Premium,Electronics,Adapter,Zebronics,1062.17,1258,0,0,195.83,15.57,0
+PROD00896,Tech Plus Adapter Basic,Electronics,Adapter,Tech Plus,1414.3,1932,0,0,517.7,26.8,0
+PROD00897,Tech Plus Adapter Standard,Electronics,Adapter,Tech Plus,372.13,570,0,0,197.87,34.71,0
+PROD00898,Tech Plus Adapter Plus,Electronics,Adapter,Tech Plus,400.62,655,0,0,254.38,38.84,0
+PROD00899,Tech Plus Adapter Pro,Electronics,Adapter,Tech Plus,1247.93,1501,0,0,253.07,16.86,0
+PROD00900,Tech Plus Adapter Premium,Electronics,Adapter,Tech Plus,388.63,467,0,0,78.37,16.78,0
+PROD00901,Classmate Pen Pack 1,Stationery,Pen,Classmate,15.13,18,0,0,2.87,15.94,0
+PROD00902,Classmate Pen Pack 2,Stationery,Pen,Classmate,177.26,213,0,0,35.74,16.78,0
+PROD00903,Classmate Pen Pack 3,Stationery,Pen,Classmate,68.91,93,0,0,24.09,25.9,0
+PROD00904,Classmate Pen Pack 5,Stationery,Pen,Classmate,195.32,286,0,0,90.68,31.71,0
+PROD00905,Classmate Pen Pack 10,Stationery,Pen,Classmate,36.26,50,0,0,13.74,27.48,0
+PROD00906,Camlin Pen Pack 1,Stationery,Pen,Camlin,23.1,37,0,0,13.9,37.57,0
+PROD00907,Camlin Pen Pack 2,Stationery,Pen,Camlin,32.89,48,0,0,15.11,31.48,0
+PROD00908,Camlin Pen Pack 3,Stationery,Pen,Camlin,107.51,177,0,0,69.49,39.26,0
+PROD00909,Camlin Pen Pack 5,Stationery,Pen,Camlin,173.44,240,0,0,66.56,27.73,0
+PROD00910,Camlin Pen Pack 10,Stationery,Pen,Camlin,244.74,293,0,0,48.26,16.47,0
+PROD00911,DOMS Pen Pack 1,Stationery,Pen,DOMS,80.84,105,0,0,24.16,23.01,0
+PROD00912,DOMS Pen Pack 2,Stationery,Pen,DOMS,42.03,53,0,0,10.97,20.7,0
+PROD00913,DOMS Pen Pack 3,Stationery,Pen,DOMS,105.85,136,0,0,30.15,22.17,0
+PROD00914,DOMS Pen Pack 5,Stationery,Pen,DOMS,93.87,147,0,0,53.13,36.14,0
+PROD00915,DOMS Pen Pack 10,Stationery,Pen,DOMS,141.95,209,0,0,67.05,32.08,0
+PROD00916,Cello Pen Pack 1,Stationery,Pen,Cello,33.67,56,0,0,22.33,39.88,0
+PROD00917,Cello Pen Pack 2,Stationery,Pen,Cello,163.53,237,0,0,73.47,31.0,0
+PROD00918,Cello Pen Pack 3,Stationery,Pen,Cello,39.25,62,0,0,22.75,36.69,0
+PROD00919,Cello Pen Pack 5,Stationery,Pen,Cello,163.81,230,0,0,66.19,28.78,0
+PROD00920,Cello Pen Pack 10,Stationery,Pen,Cello,37.61,62,0,0,24.39,39.34,0
+PROD00921,Classmate Pencil Pack 1,Stationery,Pencil,Classmate,182.62,293,0,0,110.38,37.67,0
+PROD00922,Classmate Pencil Pack 2,Stationery,Pencil,Classmate,124.84,207,0,0,82.16,39.69,0
+PROD00923,Classmate Pencil Pack 3,Stationery,Pencil,Classmate,165.32,208,0,0,42.68,20.52,0
+PROD00924,Classmate Pencil Pack 5,Stationery,Pencil,Classmate,177.3,276,0,0,98.7,35.76,0
+PROD00925,Classmate Pencil Pack 10,Stationery,Pencil,Classmate,60.93,96,0,0,35.07,36.53,0
+PROD00926,Camlin Pencil Pack 1,Stationery,Pencil,Camlin,106.32,147,0,0,40.68,27.67,0
+PROD00927,Camlin Pencil Pack 2,Stationery,Pencil,Camlin,67.32,95,0,0,27.68,29.14,0
+PROD00928,Camlin Pencil Pack 3,Stationery,Pencil,Camlin,117.53,163,0,0,45.47,27.9,0
+PROD00929,Camlin Pencil Pack 5,Stationery,Pencil,Camlin,128.61,194,0,0,65.39,33.71,0
+PROD00930,Camlin Pencil Pack 10,Stationery,Pencil,Camlin,196.84,263,0,0,66.16,25.16,0
+PROD00931,DOMS Pencil Pack 1,Stationery,Pencil,DOMS,152.93,244,0,0,91.07,37.32,0
+PROD00932,DOMS Pencil Pack 2,Stationery,Pencil,DOMS,10.88,13,0,0,2.12,16.31,0
+PROD00933,DOMS Pencil Pack 3,Stationery,Pencil,DOMS,163.41,204,0,0,40.59,19.9,0
+PROD00934,DOMS Pencil Pack 5,Stationery,Pencil,DOMS,160.67,235,0,0,74.33,31.63,0
+PROD00935,DOMS Pencil Pack 10,Stationery,Pencil,DOMS,110.87,163,0,0,52.13,31.98,0
+PROD00936,Cello Pencil Pack 1,Stationery,Pencil,Cello,173.03,255,0,0,81.97,32.15,0
+PROD00937,Cello Pencil Pack 2,Stationery,Pencil,Cello,116.41,173,0,0,56.59,32.71,0
+PROD00938,Cello Pencil Pack 3,Stationery,Pencil,Cello,91.32,134,0,0,42.68,31.85,0
+PROD00939,Cello Pencil Pack 5,Stationery,Pencil,Cello,145.85,211,0,0,65.15,30.88,0
+PROD00940,Cello Pencil Pack 10,Stationery,Pencil,Cello,186.4,289,0,0,102.6,35.5,0
+PROD00941,Classmate Notebook Pack 1,Stationery,Notebook,Classmate,205.59,246,0,0,40.41,16.43,0
+PROD00942,Classmate Notebook Pack 2,Stationery,Notebook,Classmate,187.06,234,0,0,46.94,20.06,0
+PROD00943,Classmate Notebook Pack 3,Stationery,Notebook,Classmate,168.25,219,0,0,50.75,23.17,0
+PROD00944,Classmate Notebook Pack 5,Stationery,Notebook,Classmate,108.98,165,0,0,56.02,33.95,0
+PROD00945,Classmate Notebook Pack 10,Stationery,Notebook,Classmate,180.18,226,0,0,45.82,20.27,0
+PROD00946,Camlin Notebook Pack 1,Stationery,Notebook,Camlin,202.59,239,0,0,36.41,15.23,0
+PROD00947,Camlin Notebook Pack 2,Stationery,Notebook,Camlin,157.72,215,0,0,57.28,26.64,0
+PROD00948,Camlin Notebook Pack 3,Stationery,Notebook,Camlin,175.45,288,0,0,112.55,39.08,0
+PROD00949,Camlin Notebook Pack 5,Stationery,Notebook,Camlin,212.56,284,0,0,71.44,25.15,0
+PROD00950,Camlin Notebook Pack 10,Stationery,Notebook,Camlin,51.5,65,0,0,13.5,20.77,0
+PROD00951,DOMS Notebook Pack 1,Stationery,Notebook,DOMS,72.37,95,0,0,22.63,23.82,0
+PROD00952,DOMS Notebook Pack 2,Stationery,Notebook,DOMS,252.08,298,0,0,45.92,15.41,0
+PROD00953,DOMS Notebook Pack 3,Stationery,Notebook,DOMS,150.62,179,0,0,28.38,15.85,0
+PROD00954,DOMS Notebook Pack 5,Stationery,Notebook,DOMS,38.57,64,0,0,25.43,39.73,0
+PROD00955,DOMS Notebook Pack 10,Stationery,Notebook,DOMS,89.5,123,0,0,33.5,27.24,0
+PROD00956,Cello Notebook Pack 1,Stationery,Notebook,Cello,165.06,238,0,0,72.94,30.65,0
+PROD00957,Cello Notebook Pack 2,Stationery,Notebook,Cello,169.62,266,0,0,96.38,36.23,0
+PROD00958,Cello Notebook Pack 3,Stationery,Notebook,Cello,160.92,257,0,0,96.08,37.39,0
+PROD00959,Cello Notebook Pack 5,Stationery,Notebook,Cello,33.34,53,0,0,19.66,37.09,0
+PROD00960,Cello Notebook Pack 10,Stationery,Notebook,Cello,127.46,188,0,0,60.54,32.2,0
+PROD00961,Classmate Eraser Pack 1,Stationery,Eraser,Classmate,83.98,115,0,0,31.02,26.97,0
+PROD00962,Classmate Eraser Pack 2,Stationery,Eraser,Classmate,157.97,253,0,0,95.03,37.56,0
+PROD00963,Classmate Eraser Pack 3,Stationery,Eraser,Classmate,106.71,173,0,0,66.29,38.32,0
+PROD00964,Classmate Eraser Pack 5,Stationery,Eraser,Classmate,41.18,68,0,0,26.82,39.44,0
+PROD00965,Classmate Eraser Pack 10,Stationery,Eraser,Classmate,50.0,65,0,0,15.0,23.08,0
+PROD00966,Camlin Eraser Pack 1,Stationery,Eraser,Camlin,97.69,134,0,0,36.31,27.1,0
+PROD00967,Camlin Eraser Pack 2,Stationery,Eraser,Camlin,132.45,179,0,0,46.55,26.01,0
+PROD00968,Camlin Eraser Pack 3,Stationery,Eraser,Camlin,102.33,128,0,0,25.67,20.05,0
+PROD00969,Camlin Eraser Pack 5,Stationery,Eraser,Camlin,79.81,105,0,0,25.19,23.99,0
+PROD00970,Camlin Eraser Pack 10,Stationery,Eraser,Camlin,128.75,212,0,0,83.25,39.27,0
+PROD00971,DOMS Eraser Pack 1,Stationery,Eraser,DOMS,179.53,240,0,0,60.47,25.2,0
+PROD00972,DOMS Eraser Pack 2,Stationery,Eraser,DOMS,9.31,12,0,0,2.69,22.42,0
+PROD00973,DOMS Eraser Pack 3,Stationery,Eraser,DOMS,119.79,152,0,0,32.21,21.19,0
+PROD00974,DOMS Eraser Pack 5,Stationery,Eraser,DOMS,49.59,62,0,0,12.41,20.02,0
+PROD00975,DOMS Eraser Pack 10,Stationery,Eraser,DOMS,134.25,197,0,0,62.75,31.85,0
+PROD00976,Cello Eraser Pack 1,Stationery,Eraser,Cello,45.26,68,0,0,22.74,33.44,0
+PROD00977,Cello Eraser Pack 2,Stationery,Eraser,Cello,235.61,280,0,0,44.39,15.85,0
+PROD00978,Cello Eraser Pack 3,Stationery,Eraser,Cello,156.59,208,0,0,51.41,24.72,0
+PROD00979,Cello Eraser Pack 5,Stationery,Eraser,Cello,129.34,188,0,0,58.66,31.2,0
+PROD00980,Cello Eraser Pack 10,Stationery,Eraser,Cello,78.74,98,0,0,19.26,19.65,0
+PROD00981,Classmate Marker Pack 1,Stationery,Marker,Classmate,40.71,53,0,0,12.29,23.19,0
+PROD00982,Classmate Marker Pack 2,Stationery,Marker,Classmate,46.18,70,0,0,23.82,34.03,0
+PROD00983,Classmate Marker Pack 3,Stationery,Marker,Classmate,71.41,103,0,0,31.59,30.67,0
+PROD00984,Classmate Marker Pack 5,Stationery,Marker,Classmate,188.92,271,0,0,82.08,30.29,0
+PROD00985,Classmate Marker Pack 10,Stationery,Marker,Classmate,145.39,206,0,0,60.61,29.42,0
+PROD00986,Camlin Marker Pack 1,Stationery,Marker,Camlin,220.41,285,0,0,64.59,22.66,0
+PROD00987,Camlin Marker Pack 2,Stationery,Marker,Camlin,188.66,294,0,0,105.34,35.83,0
+PROD00988,Camlin Marker Pack 3,Stationery,Marker,Camlin,52.39,81,0,0,28.61,35.32,0
+PROD00989,Camlin Marker Pack 5,Stationery,Marker,Camlin,30.21,37,0,0,6.79,18.35,0
+PROD00990,Camlin Marker Pack 10,Stationery,Marker,Camlin,163.61,258,0,0,94.39,36.59,0
+PROD00991,DOMS Marker Pack 1,Stationery,Marker,DOMS,215.73,297,0,0,81.27,27.36,0
+PROD00992,DOMS Marker Pack 2,Stationery,Marker,DOMS,168.89,219,0,0,50.11,22.88,0
+PROD00993,DOMS Marker Pack 3,Stationery,Marker,DOMS,171.16,237,0,0,65.84,27.78,0
+PROD00994,DOMS Marker Pack 5,Stationery,Marker,DOMS,181.71,299,0,0,117.29,39.23,0
+PROD00995,DOMS Marker Pack 10,Stationery,Marker,DOMS,96.7,159,0,0,62.3,39.18,0
+PROD00996,Cello Marker Pack 1,Stationery,Marker,Cello,191.57,285,0,0,93.43,32.78,0
+PROD00997,Cello Marker Pack 2,Stationery,Marker,Cello,234.9,299,0,0,64.1,21.44,0
+PROD00998,Cello Marker Pack 3,Stationery,Marker,Cello,211.76,291,0,0,79.24,27.23,0
+PROD00999,Cello Marker Pack 5,Stationery,Marker,Cello,116.69,147,0,0,30.31,20.62,0
+PROD01000,Cello Marker Pack 10,Stationery,Marker,Cello,231.22,287,0,0,55.78,19.44,0

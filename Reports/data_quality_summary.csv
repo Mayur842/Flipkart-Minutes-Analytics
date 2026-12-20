@@ -1,0 +1,8 @@
+dataset_name,total_rows,total_columns,missing_values,duplicate_rows,memory_mb
+customers,10000,6,0,0,2.83
+products,1000,8,0,0,0.31
+dark_stores,50,6,0,0,0.01
+delivery_partners,300,5,0,0,0.08
+orders,50000,15,56000,0,26.51
+order_items,149688,7,0,0,29.69
+inventory,10000,8,0,0,3.02

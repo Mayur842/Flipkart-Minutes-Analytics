@@ -1,0 +1,8 @@
+table_name,expected_rows,imported_rows,total_columns,execution_seconds,status
+customers,10000,10000,8,0.27,SUCCESS
+products,1000,1000,12,0.04,SUCCESS
+dark_stores,50,50,7,0.01,SUCCESS
+delivery_partners,300,300,6,0.02,SUCCESS
+orders,50000,50000,47,5.0,SUCCESS
+order_items,149688,149688,10,6.09,SUCCESS
+inventory,10000,10000,17,0.53,SUCCESS

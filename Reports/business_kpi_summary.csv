@@ -1,0 +1,12 @@
+metric,value
+Total Orders,50000.0
+Delivered Orders,47000.0
+Cancelled Orders,3000.0
+Total Revenue,47277620.2
+Contribution Profit,10415403.5
+Contribution Margin Percentage,22.03
+On Time Delivery Percentage,70.15
+Average Delivery Minutes,10.63
+Total Anomalous Orders,9384.0
+Inventory Value,38583007.77
+Wastage Cost,427543.62

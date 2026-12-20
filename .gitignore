@@ -1,0 +1,40 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Virtual Environment
+.venv/
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Confidential Files
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+
+# Temporary Files
+*.tmp
+*.log
+~$*
+
+# VS Code
+.vscode/
+
+# Windows Files
+Thumbs.db
+desktop.ini
+
+# Backup Files
+requirements_backup/
+*.bak
+
+# Power BI Temporary Files
+*.pbix.lock
+*.pbit.lock

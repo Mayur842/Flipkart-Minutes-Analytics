@@ -1,0 +1,8 @@
+dataset,file_name,total_rows,total_columns,file_size_mb,export_status
+customers,customers.csv,10000,8,0.6,SUCCESS
+products,products.csv,1000,12,0.09,SUCCESS
+dark_stores,dark_stores.csv,50,7,0.0,SUCCESS
+delivery_partners,delivery_partners.csv,300,6,0.02,SUCCESS
+orders,orders.csv,50000,47,12.15,SUCCESS
+order_items,order_items.csv,149688,10,9.7,SUCCESS
+inventory,inventory.csv,10000,17,0.88,SUCCESS

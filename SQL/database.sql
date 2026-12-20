@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS flipkart_minutes_db
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_0900_ai_ci;
+
+USE flipkart_minutes_db;
+
+SHOW DATABASES;
+
+SELECT DATABASE();

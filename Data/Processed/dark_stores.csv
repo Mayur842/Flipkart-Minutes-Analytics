@@ -1,0 +1,51 @@
+store_id,store_name,city,area,opening_date,store_capacity,store_age_days
+STORE001,FM Pune Kothrud 001,Pune,Kothrud,2026-08-15,6824,118
+STORE002,FM Pune Hinjewadi 002,Pune,Hinjewadi,2026-01-22,17149,323
+STORE003,FM Pune Baner 003,Pune,Baner,2025-12-19,9012,357
+STORE004,FM Pune Wakad 004,Pune,Wakad,2026-09-23,7286,79
+STORE005,FM Pune Kothrud 005,Pune,Kothrud,2026-03-26,6679,260
+STORE006,FM Pune Kothrud 006,Pune,Kothrud,2026-03-15,17135,271
+STORE007,FM Pune Hadapsar 007,Pune,Hadapsar,2026-03-06,6424,280
+STORE008,FM Pune Hadapsar 008,Pune,Hadapsar,2026-02-02,11912,312
+STORE009,FM Pune Hinjewadi 009,Pune,Hinjewadi,2026-09-22,5488,80
+STORE010,FM Pune Hinjewadi 010,Pune,Hinjewadi,2026-01-18,8582,327
+STORE011,FM Pune Wakad 011,Pune,Wakad,2026-08-29,13279,104
+STORE012,FM Pune Hadapsar 012,Pune,Hadapsar,2026-09-23,5434,79
+STORE013,FM Pune Hadapsar 013,Pune,Hadapsar,2026-11-21,8257,20
+STORE014,FM Mumbai Malad 014,Mumbai,Malad,2026-07-09,15647,155
+STORE015,FM Mumbai Malad 015,Mumbai,Malad,2026-01-12,13928,333
+STORE016,FM Mumbai Powai 016,Mumbai,Powai,2026-07-27,8611,137
+STORE017,FM Mumbai Powai 017,Mumbai,Powai,2026-05-22,14654,203
+STORE018,FM Mumbai Dadar 018,Mumbai,Dadar,2025-12-22,18261,354
+STORE019,FM Mumbai Andheri 019,Mumbai,Andheri,2025-12-21,17432,355
+STORE020,FM Mumbai Borivali 020,Mumbai,Borivali,2026-01-15,16438,330
+STORE021,FM Mumbai Powai 021,Mumbai,Powai,2026-03-04,10574,282
+STORE022,FM Mumbai Dadar 022,Mumbai,Dadar,2026-03-10,7547,276
+STORE023,FM Mumbai Borivali 023,Mumbai,Borivali,2026-06-24,17509,170
+STORE024,FM Mumbai Dadar 024,Mumbai,Dadar,2026-07-31,6674,133
+STORE025,FM Mumbai Andheri 025,Mumbai,Andheri,2025-12-20,11224,356
+STORE026,FM Nashik Panchavati 026,Nashik,Panchavati,2026-07-15,10881,149
+STORE027,FM Nashik Nashik Road 027,Nashik,Nashik Road,2026-02-25,14891,289
+STORE028,FM Nashik Nashik Road 028,Nashik,Nashik Road,2026-09-14,18223,88
+STORE029,FM Nashik Panchavati 029,Nashik,Panchavati,2026-08-19,16955,114
+STORE030,FM Nashik Satpur 030,Nashik,Satpur,2026-09-08,13785,94
+STORE031,FM Nashik Panchavati 031,Nashik,Panchavati,2026-07-09,11201,155
+STORE032,FM Nashik Panchavati 032,Nashik,Panchavati,2026-05-21,14044,204
+STORE033,FM Nashik Nashik Road 033,Nashik,Nashik Road,2026-03-05,18588,281
+STORE034,FM Nagpur Sitabuldi 034,Nagpur,Sitabuldi,2026-06-02,14459,192
+STORE035,FM Nagpur Manish Nagar 035,Nagpur,Manish Nagar,2026-07-26,16543,138
+STORE036,FM Nagpur Dharampeth 036,Nagpur,Dharampeth,2026-03-28,5750,258
+STORE037,FM Nagpur Manish Nagar 037,Nagpur,Manish Nagar,2026-10-20,17665,52
+STORE038,FM Nagpur Sitabuldi 038,Nagpur,Sitabuldi,2026-11-12,6307,29
+STORE039,FM Sambhaji Nagar Waluj 039,Sambhaji Nagar,Waluj,2025-12-12,19196,364
+STORE040,FM Sambhaji Nagar CIDCO 040,Sambhaji Nagar,CIDCO,2026-09-30,11227,72
+STORE041,FM Sambhaji Nagar Garkheda 041,Sambhaji Nagar,Garkheda,2026-10-18,12428,54
+STORE042,FM Sambhaji Nagar Garkheda 042,Sambhaji Nagar,Garkheda,2026-02-10,7664,304
+STORE043,FM Kolhapur Tarabai Park 043,Kolhapur,Tarabai Park,2026-09-07,10820,95
+STORE044,FM Kolhapur Shahupuri 044,Kolhapur,Shahupuri,2026-05-23,15980,202
+STORE045,FM Kolhapur Tarabai Park 045,Kolhapur,Tarabai Park,2026-04-21,16498,234
+STORE046,FM Dhule Deopur 046,Dhule,Deopur,2026-03-27,14980,259
+STORE047,FM Dhule Walwadi 047,Dhule,Walwadi,2026-02-08,13751,306
+STORE048,FM Dhule Walwadi 048,Dhule,Walwadi,2026-03-03,7677,283
+STORE049,FM Bhusawal Railway Colony 049,Bhusawal,Railway Colony,2026-10-02,11216,70
+STORE050,FM Bhusawal Nashirabad Road 050,Bhusawal,Nashirabad Road,2026-04-19,15485,236

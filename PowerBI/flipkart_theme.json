@@ -1,0 +1,44 @@
+
+{
+    "name": "Flipkart Minutes Analytics",
+    "dataColors": [
+        "#2874F0",
+        "#FFE500",
+        "#16A34A",
+        "#DC2626",
+        "#F59E0B",
+        "#172B4D",
+        "#06B6D4",
+        "#8B5CF6",
+        "#EC4899",
+        "#64748B"
+    ],
+    "background": "#F5F7FA",
+    "foreground": "#172B4D",
+    "tableAccent": "#2874F0",
+    "good": "#16A34A",
+    "neutral": "#F59E0B",
+    "bad": "#DC2626",
+    "textClasses": {
+        "title": {
+            "fontFace": "Segoe UI Semibold",
+            "fontSize": 14,
+            "color": "#172B4D"
+        },
+        "label": {
+            "fontFace": "Segoe UI",
+            "fontSize": 11,
+            "color": "#172B4D"
+        },
+        "callout": {
+            "fontFace": "Segoe UI Semibold",
+            "fontSize": 28,
+            "color": "#172B4D"
+        },
+        "header": {
+            "fontFace": "Segoe UI Semibold",
+            "fontSize": 12,
+            "color": "#172B4D"
+        }
+    }
+}
